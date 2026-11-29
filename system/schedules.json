@@ -5,10 +5,10 @@
   "source_of_truth": "github",
   "canonical_location": "chaishillomnitech1/scrollverse-co · system/schedules.json",
   "counts": {
-    "total": 45,
-    "house_schedules": 19,
+    "total": 46,
+    "house_schedules": 20,
     "house_enabled": 15,
-    "house_disabled": 4,
+    "house_disabled": 5,
     "runtime_managed": 26
   },
   "schedules": [
@@ -191,6 +191,22 @@
       "delivery": "main chat (d9bda939-eee0-4a61-8521-01ffc7dfe713)",
       "world": "The Quantum Research Desk — the house's four-lens research chamber",
       "evolution": "Evolves the house's picture of its fields every six hours, change measured against change; enhances the task of decisions made on sealed, sourced digests."
+    },
+    {
+      "id": "sample-vault-short-audio",
+      "title": "Sample Vault short audio — daily rotation (prepared)",
+      "cadence": {
+        "human": "Daily at 12:00 America/New_York (proposed; disabled until the founder names the first surface)",
+        "kind": "daily",
+        "time": "12:00:00",
+        "timezone": "America/New_York"
+      },
+      "enabled": false,
+      "owner": null,
+      "purpose": "PREPARED — load one short audio clip per day from the verified Sample Vault stock (84 items) in a drumless-first, era-by-era rotation, each with its one-line license basis, provenance, and transcript excerpt where the work has words. Disabled until the founder names the first surface; Section B in-house holdings never load.",
+      "delivery": null,
+      "world": "The Sample Vault — the verified-free sound archive of the catalog estate",
+      "evolution": "Evolves the vault from a preserved archive into a daily public listening rotation, one verified sample at a time; enhances the task of free works being heard, preserved, and returned to circulation with their licenses and histories attached."
     },
     {
       "id": "sam-gov-validation-watch",

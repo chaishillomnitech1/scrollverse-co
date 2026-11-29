@@ -10,7 +10,7 @@ generated 29 Nov 2026 from a full inventory of the saved schedules — every job
 found, nothing invented, nothing omitted. (v1.1, same day: each schedule gained
 its world and its evolution line — see *The ecosystem* below.)
 
-**Counts:** 45 schedules inventoried — 19 house schedules (15 enabled, 4 disabled)
+**Counts:** 46 schedules inventoried — 20 house schedules (15 enabled, 5 disabled)
 and 26 runtime-managed system jobs (listed separately below).
 
 ## House schedules
@@ -36,6 +36,7 @@ and 26 runtime-managed system jobs (listed separately below).
 | ScrollVerse daily newsletter — all socials (`daily-newsletter-all-socials`) | Daily 19:11:11 (user's current timezone) | **Disabled** | Post the daily newsletter digest to the Facebook profile and Instagram @chaishill and @chasedreamz_management. |
 | Share ScrollVerse everywhere, daily (`share-all-places-daily`) | Daily 10:48:40 (user's current timezone) | **Disabled** | Share the next ScrollVerse site in the daily rotation across Facebook and Instagram, with the full site list appended. |
 | Unclaimed property quarterly recheck (`unclaimed-property-quarterly`) | Monthly on the 18th, 08:00 America/New_York (acts only Feb, May, Aug, Nov) | **Disabled** | Quarterly NJ + NY unclaimed-property recheck for Chais Hill and his LLCs; never files a claim — claiming is the founder's hand only. |
+| Sample Vault short audio — daily rotation (prepared) (`sample-vault-short-audio`) | Daily 12:00 America/New_York (proposed) | **Disabled** | PREPARED — load one short audio clip per day from the verified Sample Vault stock (84 items) in a drumless-first, era-by-era rotation, each with its one-line license basis, provenance, and transcript excerpt where the work has words. Disabled until the founder names the first surface; Section B in-house holdings never load. |
 
 ## The ecosystem — every schedule its own world
 
@@ -59,6 +60,7 @@ and the task it enhances.
 | `new-project-genesis-monthly` | The Genesis Bench — the founder's new-projects cadence | Evolves the board's future, one scoped project a month; enhances the task of growth that grows from what already exists. |
 | `pressing2-ig-resume` | The House Versions — the twelve pieces and their Pressing 2 swap on @chaishill | Evolves Pressing 2 from Facebook-complete to standing on both platforms; enhances the task of the silent-frequency pressing living everywhere the first pressing stands. |
 | `quantum-research-desk-pass` | The Quantum Research Desk — the house's four-lens research chamber | Evolves the house's picture of its fields every six hours, change measured against change; enhances the task of decisions made on sealed, sourced digests. |
+| `sample-vault-short-audio` | The Sample Vault — the verified-free sound archive of the catalog estate | Evolves the vault from a preserved archive into a daily public listening rotation, one verified sample at a time; enhances the task of free works being heard, preserved, and returned to circulation with their licenses and histories attached. |
 | `sam-gov-validation-watch` | The Foundation Lane — SCROLL VERSE LLC's federal registration | Evolves a pending validation toward a UEI and a finished registration; enhances the task of the entity standing complete in every system that asks. |
 | `share-all-places-daily` | The Public Square — the rotation of ScrollVerse's live sites across the founder's socials | Evolves the world's surface day by day, one site at a time; enhances the task of every door being shown, in turn, to everyone. |
 | `sovereign-empire-anime-daily` | Sovereign Empire — the Sovereign Architect's anime lane | Evolves the Architect's city one episode each morning; enhances the task of a world built in the open, under her own name. |
