@@ -86,6 +86,26 @@ if ('serviceWorker' in navigator) {
 <a class="card" href="https://x.com/ChaisHill" target="_blank" rel="noopener"><div class="mark">𝕏</div><h3>X — @ChaisHill</h3><p class="small">The founder on X.</p></a>
 </div>
 
+<h2 class="sec">Join the List</h2>
+<div class="guide">
+<p style="margin:0">Join the ScrollVerse list — drops, raffles, and releases, direct. No middle man.</p>
+<p style="margin:12px 0 0">
+<input id="jlhName" type="text" autocomplete="name" placeholder="Your name" style="background:var(--card);border:1px solid #2c2c38;border-radius:8px;color:var(--ink);padding:10px 12px;font-family:Georgia,serif;font-size:15px;margin:0 6px 8px 0;max-width:220px">
+<input id="jlhEmail" type="email" autocomplete="email" placeholder="you@example.com" style="background:var(--card);border:1px solid #2c2c38;border-radius:8px;color:var(--ink);padding:10px 12px;font-family:Georgia,serif;font-size:15px;margin:0 6px 8px 0;max-width:260px">
+<a href="#" id="jlhBtn" style="display:inline-block;background:var(--gold);color:#14141c;border-radius:8px;padding:10px 18px;font-weight:bold;text-decoration:none">Join the List →</a>
+</p>
+<p class="small" style="margin:8px 0 0">Your mail app opens with it filled in — one send and you're on the list. Full page: <a href="./join.html"><strong>join.html</strong></a></p>
+</div>
+<script>
+document.getElementById('jlhBtn').addEventListener('click', function(e){
+  e.preventDefault();
+  var n=document.getElementById('jlhName').value.trim();
+  var em=document.getElementById('jlhEmail').value.trim();
+  var body=encodeURIComponent('Join the ScrollVerse list — drops, raffles, and releases, direct. No middle man.\n\nName: '+n+'\nEmail: '+em+'\n');
+  window.location.href='mailto:hillchais1@gmail.com?subject='+encodeURIComponent('JOIN THE LIST')+'&body='+body;
+});
+</script>
+
 <footer>
 <p style="margin:0;font-size:14px;opacity:.85">BridgeWorld Distribution &middot; a subsidiary of SCROLL VERSE LLC &middot; <a href="./promo-packs.html">Custom AI, built Omni &amp; promo packs for artists</a></p>
 <p style="margin:4px 0 0;font-size:13px;letter-spacing:.06em;color:#c9a227">THE REACH &middot; 250+ DSPs worldwide &middot; including JPay &amp; the prison-system platforms &middot; every door open</p>

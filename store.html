@@ -60,12 +60,6 @@ Crypto (Solana): <code class="addr">FpxkpRuL6RT5a4P48Wy4FVsRSLdAFsMABMjYKsWvZr64
 <p class="pay"><a href="./gold-plan.html">Gold Plan — $1 →</a></p>
 </article>
 <article class="card">
-<h3>Raffle #1 — Sekhmet</h3>
-<p class="price">$1.00</p>
-<p class="meta">One-of-one (GODS-005) · $1,111 prize · 30 days · no purchase necessary</p>
-<p class="pay"><a href="./raffle-001-sekhmet.html">Raffle #1 — Sekhmet $1 →</a></p>
-</article>
-<article class="card">
 <img src="https://images.printify.com/mockup/6b04418f20f8128ca40acb1a/105372/102307/scrollverse-god-mode-embroidered-dad-cap.jpg?camera_label=front" alt="ScrollVerse — God Mode Embroidered Dad Cap" loading="lazy">
 <h3>ScrollVerse — God Mode Embroidered Dad Cap</h3>
 <p class="price">$35.99</p>
@@ -416,6 +410,16 @@ Crypto (Solana): <code class="addr">FpxkpRuL6RT5a4P48Wy4FVsRSLdAFsMABMjYKsWvZr64
 <button class="order" data-title="Atlas HQ — The Rider Poster 24x18" data-price="$27.99">Order through the Bridge</button>
 </article>
 </div>
+<section style="background:var(--panel);border:1px solid var(--gold);border-radius:12px;padding:22px;max-width:640px;margin:30px auto 6px;text-align:center">
+<h2 style="color:var(--gold);margin:.1em 0 .3em">Join the List</h2>
+<p style="margin:0">Join the ScrollVerse list — drops, raffles, and releases, direct. No middle man.</p>
+<p style="margin:14px 0 0">
+<input id="jlsName" type="text" autocomplete="name" placeholder="Your name" style="background:#0b0906;border:1px solid #3a2c14;border-radius:8px;color:var(--ink);padding:10px 12px;font-family:Georgia,serif;font-size:15px;margin:0 4px 8px;max-width:200px">
+<input id="jlsEmail" type="email" autocomplete="email" placeholder="you@example.com" style="background:#0b0906;border:1px solid #3a2c14;border-radius:8px;color:var(--ink);padding:10px 12px;font-family:Georgia,serif;font-size:15px;margin:0 4px 8px;max-width:240px">
+</p>
+<p class="pay" style="margin:4px 0 0"><a href="#" id="jlsBtn">Join the List →</a></p>
+<p class="meta">Your mail app opens with it filled in — one send and you're on the list. Full page: <a href="./join.html" style="color:var(--gold)">join.html</a></p>
+</section>
 </main>
 <footer>
 <p>To help all, not oppress all. We don't chase — we attract.</p>
@@ -434,6 +438,15 @@ document.querySelectorAll('button.order').forEach(function(b){
     panel.classList.add('show');
     panel.scrollIntoView({behavior:'smooth',block:'center'});
   });
+});
+</script>
+<script>
+document.getElementById('jlsBtn').addEventListener('click', function(e){
+  e.preventDefault();
+  var n=document.getElementById('jlsName').value.trim();
+  var em=document.getElementById('jlsEmail').value.trim();
+  var body=encodeURIComponent('Join the ScrollVerse list — drops, raffles, and releases, direct. No middle man.\n\nName: '+n+'\nEmail: '+em+'\n');
+  window.location.href='mailto:hillchais1@gmail.com?subject='+encodeURIComponent('JOIN THE LIST')+'&body='+body;
 });
 </script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "228c70d9e3c34fdab541b45d6ee2c16c"}'></script>
