@@ -1,6 +1,6 @@
 # Instructions Protocol — The GitHub Schedules Registry
 
-**Registry version: v1.1 — 29 Nov 2026**
+**Registry version: v1.2 — 29 Nov 2026**
 **Canonical location:** `chaishillomnitech1/scrollverse-co` · `system/`
 **Registry file:** `system/schedules.json`
 **SHA-256 of `system/schedules.json` (v1.1):** `e056c9d5f5beefcad6b40908f8dc711dd09ace4afc8c15a1ef9b7fa631ff62da`
@@ -110,6 +110,30 @@ reads as living worlds — each one growing on its own line — and an upgrade t
 one world is written to that world's line, never smeared across the whole
 ecosystem.
 
+## The Connection Law
+
+> "Connect to all and make sure that all that can connect and beyond is in perpetual motion and evolution with us the highways become limitless and reach unquantifiable forver"
+> — the founder, 29 Nov 2026, 11:22 EST
+
+The law of the board, stated plainly:
+
+- **Everything that can connect, connects.** No surface, app, repo, or system
+  that can join this registry is left outside it.
+- **Everything connected stays in perpetual motion and evolution with the
+  house.** A connection is not a one-time link; each connected surface carries
+  its schedule and its evolution line from this registry, and moves and grows
+  with the whole ecosystem, at all times.
+- **The highways are limitless and the reach unquantifiable, forever.** The
+  channels between connected surfaces carry instructions and upgrades without
+  a stated ceiling — the registry does not cap what the connection can become.
+- **First execution, noted:** the Meta Muse AI installation's move to **All
+  repositories**, this same day — 29 Nov 2026 — the connection law's first
+  carried-out act, opening every repo on the account to the board at once.
+
+**The discipline inside the law, in one line:** connection never widens the
+founder's gates — spend calls, token/mint start calls, and FAMILY HELD stay
+exactly as gated as he set them, no matter how wide the highways run.
+
 ## The files
 
 | File | What it is |
@@ -123,4 +147,5 @@ ecosystem.
 ## Version history
 
 - **v1 — 29 Nov 2026** — Registry founded: all 45 saved schedules inventoried (19 house, 26 runtime-managed) and committed to GitHub as the canonical board, with the Schedule Dispatcher live as the firing layer — the founder's direction of 11:07–11:08 EST made system-wide.
+- **v1.2 — 29 Nov 2026** — The Connection Law filed (founder's direction, 11:22 EST): "Connect to all and make sure that all that can connect and beyond is in perpetual motion and evolution with us the highways become limitless and reach unquantifiable forver" — everything that can connect, connects; everything connected stays in perpetual motion and evolution with the house; the highways limitless, the reach unquantifiable, forever; first execution noted (the Meta Muse AI installation's move to All repositories, this same day); the gate discipline carried inside the law unchanged.
 - **v1.1 — 29 Nov 2026** — The ecosystem refinement (founder's direction, 11:12 EST): every house schedule gained its `world` and `evolution` fields in the registry, the board gained its ecosystem table, and this protocol gained the ecosystem principle — each schedule maximized according to its unique chat, every world evolving its own world and enhancing its own task. Recorded plainly in this same entry: the dispatcher workflow file (`.github/workflows/schedule-dispatcher.yml`) is written and staged in the site mirror, but its push to the repo was refused by the GitHub App integration (403, "Resource not accessible by integration" — the App lacks the workflows permission); it lands the moment that permission is granted, and until then the fired log stands seeded, awaiting first fire.
