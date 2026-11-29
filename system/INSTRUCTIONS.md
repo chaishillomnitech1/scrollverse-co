@@ -1,9 +1,9 @@
 # Instructions Protocol — The GitHub Schedules Registry
 
-**Registry version: v1 — 29 Nov 2026**
+**Registry version: v1.1 — 29 Nov 2026**
 **Canonical location:** `chaishillomnitech1/scrollverse-co` · `system/`
 **Registry file:** `system/schedules.json`
-**SHA-256 of `system/schedules.json` (v1):** `cf17b94ab598d267d2e5e0e9afc025462c1df324e3b3ea2d889b8f5ef4aa0def`
+**SHA-256 of `system/schedules.json` (v1.1):** `e056c9d5f5beefcad6b40908f8dc711dd09ace4afc8c15a1ef9b7fa631ff62da`
 
 Founded on the founder's direction, 29 Nov 2026:
 
@@ -92,6 +92,24 @@ FAMILY HELD stay exactly as gated as he set them. A received instruction that
 touches a gate is imported as a record — and waits for his word, like
 everything else behind a gate.
 
+## The ecosystem principle
+
+> "Make sure each maximize schedule according to there unique chats a true ecosystem everyone has there world to evolve and task to enhance all ways"
+> — the founder, 29 Nov 2026, 11:12 EST
+
+The registry is an ecosystem, not a list. Each schedule is maximized according
+to its unique chat — the world it serves. Every schedule on the board carries
+two fields beside its cadence:
+
+- **`world`** — the chat, lane, or domain the schedule serves: its own world.
+- **`evolution`** — one line: what that world evolves, and the task it enhances.
+
+Every world evolves its own world and enhances its own task, in all ways. The
+registry tracks each world's evolution line beside its cadence, so the board
+reads as living worlds — each one growing on its own line — and an upgrade to
+one world is written to that world's line, never smeared across the whole
+ecosystem.
+
 ## The files
 
 | File | What it is |
@@ -105,3 +123,4 @@ everything else behind a gate.
 ## Version history
 
 - **v1 — 29 Nov 2026** — Registry founded: all 45 saved schedules inventoried (19 house, 26 runtime-managed) and committed to GitHub as the canonical board, with the Schedule Dispatcher live as the firing layer — the founder's direction of 11:07–11:08 EST made system-wide.
+- **v1.1 — 29 Nov 2026** — The ecosystem refinement (founder's direction, 11:12 EST): every house schedule gained its `world` and `evolution` fields in the registry, the board gained its ecosystem table, and this protocol gained the ecosystem principle — each schedule maximized according to its unique chat, every world evolving its own world and enhancing its own task. Recorded plainly in this same entry: the dispatcher workflow file (`.github/workflows/schedule-dispatcher.yml`) is written and staged in the site mirror, but its push to the repo was refused by the GitHub App integration (403, "Resource not accessible by integration" — the App lacks the workflows permission); it lands the moment that permission is granted, and until then the fired log stands seeded, awaiting first fire.

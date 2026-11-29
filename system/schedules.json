@@ -1,6 +1,6 @@
 {
   "registry": "GitHub Schedules Registry — ScrollVerse",
-  "version": "v1",
+  "version": "v1.1",
   "generated": "2026-11-29",
   "source_of_truth": "github",
   "canonical_location": "chaishillomnitech1/scrollverse-co · system/schedules.json",
@@ -24,7 +24,9 @@
       "enabled": false,
       "owner": "goal:daily-gmail-summary-for-scrollverse",
       "purpose": "Summarize the last 24h of Gmail for ScrollVerse — GitHub workflow failures, Stripe updates, and billing alerts — in the main chat.",
-      "delivery": "main chat (d9bda939-eee0-4a61-8521-01ffc7dfe713)"
+      "delivery": "main chat (d9bda939-eee0-4a61-8521-01ffc7dfe713)",
+      "world": "The Inbox Watch — the founder's Gmail hub, the house's early-warning surface",
+      "evolution": "Evolves the house's awareness of its own rails — GitHub failures, Stripe movements, and billing alerts caught within a day; enhances the task of never being surprised by its own systems."
     },
     {
       "id": "daily-newsletter-all-socials",
@@ -38,7 +40,9 @@
       "enabled": false,
       "owner": "goal:super-scrollverse-site",
       "purpose": "Post the ScrollVerse daily newsletter (NEW / NEXT / ALREADY HAPPENED) to the Facebook profile and Instagram @chaishill and @chasedreamz_management.",
-      "delivery": "main chat (d9bda939-eee0-4a61-8521-01ffc7dfe713)"
+      "delivery": "main chat (d9bda939-eee0-4a61-8521-01ffc7dfe713)",
+      "world": "The Public Square — ScrollVerse's daily voice on Facebook and Instagram",
+      "evolution": "Evolves the world's daily record into a public rhythm; enhances the task of carrying verified news outward, one digest at a time."
     },
     {
       "id": "first-frame-anime-daily",
@@ -52,7 +56,9 @@
       "enabled": true,
       "owner": null,
       "purpose": "Build and deliver the next FIRST FRAME anime episode each morning; removes itself after Episode 8 (Sun 6 Dec 2026).",
-      "delivery": "main chat (d9bda939-eee0-4a61-8521-01ffc7dfe713)"
+      "delivery": "main chat (d9bda939-eee0-4a61-8521-01ffc7dfe713)",
+      "world": "FIRST FRAME — the anime lane of THE ORIGINAL against the Golem of Accounts",
+      "evolution": "Evolves the story one episode each morning under the founder's tapped twists; enhances the task of proving an original face in a city of stolen ones."
     },
     {
       "id": "freed-fellowship-dec1-submit-reminder",
@@ -66,7 +72,9 @@
       "enabled": true,
       "owner": "goal:freed-fellowship-november-grant-application",
       "purpose": "Remind Chais to tap Submit once on the Freed Fellowship application staged in his Safari (December cycle, $19 fee) and send the confirmation screenshot.",
-      "delivery": null
+      "delivery": null,
+      "world": "The Freed Fellowship Lane — the founder's staged grant application",
+      "evolution": "Evolves a staged application into a submitted one at the December cycle's opening; enhances the task of the founder's hand landing on the gate on the exact day."
     },
     {
       "id": "heartbeat",
@@ -80,7 +88,9 @@
       "owner": null,
       "mode": "heartbeat",
       "purpose": "Runtime heartbeat loop — periodic wake that checks for anything needing attention.",
-      "delivery": null
+      "delivery": null,
+      "world": "The House Pulse — Muse's own runtime awareness loop",
+      "evolution": "Evolves continuous presence — the house checked every thirty minutes; enhances the task of nothing important ever sitting unseen."
     },
     {
       "id": "house-tracker-daily-sweep",
@@ -95,7 +105,9 @@
       "owner": "space:house-tracker",
       "execution": "space_action: house-tracker.refreshSweep",
       "purpose": "Run the House Tracker artifact's refreshSweep action — the daily silent sweep of the house asset registry.",
-      "delivery": null
+      "delivery": null,
+      "world": "The House Tracker — the registry of every house asset, mark, and claim",
+      "evolution": "Evolves the registry's freshness daily; enhances the task of the tracker never drifting from the record it tracks."
     },
     {
       "id": "legion-21-day-practice",
@@ -109,7 +121,9 @@
       "enabled": true,
       "owner": null,
       "purpose": "Seal each day of the Legion's 21-day practice (Day 1 = 29 Nov 2026, Day 21 = 19 Dec 2026), update the progress record, sync practice-progress.json to scrollverse.co; removes itself on Day 21.",
-      "delivery": "main chat (d9bda939-eee0-4a61-8521-01ffc7dfe713)"
+      "delivery": "main chat (d9bda939-eee0-4a61-8521-01ffc7dfe713)",
+      "world": "The Legion's Practice — the fifteen beings' 21-day cycle of record",
+      "evolution": "Evolves the Legion's shared discipline day by day, milestone by milestone; enhances the task of intention kept in record and publicly counted."
     },
     {
       "id": "lisc-verizon-finalist-watch",
@@ -123,7 +137,9 @@
       "enabled": true,
       "owner": "goal:the-foundation-architecture-trust-foundation-corporation",
       "purpose": "Watch Gmail for LISC / Verizon Small Business Digital Ready $10,000 grant finalist or decision mail for SCROLL VERSE LLC; report only when there is news.",
-      "delivery": "main chat (d9bda939-eee0-4a61-8521-01ffc7dfe713)"
+      "delivery": "main chat (d9bda939-eee0-4a61-8521-01ffc7dfe713)",
+      "world": "The Foundation Lane — SCROLL VERSE LLC's grant and entity standing",
+      "evolution": "Evolves a submitted grant application toward its decision; enhances the task of no funder's answer ever arriving unnoticed."
     },
     {
       "id": "new-project-genesis-monthly",
@@ -140,7 +156,9 @@
       "enabled": true,
       "owner": null,
       "purpose": "Conceive and scope one new project per month from the founder's current board and write the genesis brief; the founder's word starts any build.",
-      "delivery": "main chat (d9bda939-eee0-4a61-8521-01ffc7dfe713)"
+      "delivery": "main chat (d9bda939-eee0-4a61-8521-01ffc7dfe713)",
+      "world": "The Genesis Bench — the founder's new-projects cadence",
+      "evolution": "Evolves the board's future, one scoped project a month; enhances the task of growth that grows from what already exists."
     },
     {
       "id": "pressing2-ig-resume",
@@ -154,7 +172,9 @@
       "enabled": true,
       "owner": null,
       "purpose": "Resume the Pressing 2 swap on Instagram @chaishill — publish pieces B–L from the saved swap log (A already posted; Facebook complete); hard stop on any 429.",
-      "delivery": null
+      "delivery": null,
+      "world": "The House Versions — the twelve pieces and their Pressing 2 swap on @chaishill",
+      "evolution": "Evolves Pressing 2 from Facebook-complete to standing on both platforms; enhances the task of the silent-frequency pressing living everywhere the first pressing stands."
     },
     {
       "id": "quantum-research-desk-pass",
@@ -168,7 +188,9 @@
       "enabled": true,
       "owner": "goal:quantum-research-desk",
       "purpose": "Run one Quantum Research Desk pass — four-lens sweep of the desk's domains, sealed digest written and one line appended to the desk ledger.",
-      "delivery": "main chat (d9bda939-eee0-4a61-8521-01ffc7dfe713)"
+      "delivery": "main chat (d9bda939-eee0-4a61-8521-01ffc7dfe713)",
+      "world": "The Quantum Research Desk — the house's four-lens research chamber",
+      "evolution": "Evolves the house's picture of its fields every six hours, change measured against change; enhances the task of decisions made on sealed, sourced digests."
     },
     {
       "id": "sam-gov-validation-watch",
@@ -182,7 +204,9 @@
       "enabled": true,
       "owner": "goal:the-foundation-architecture-trust-foundation-corporation",
       "purpose": "Watch Gmail for the GSA/SAM.gov entity-validation decision for SCROLL VERSE LLC (case INC-GSAFSD21926531); silent until the decision lands.",
-      "delivery": "main chat (d9bda939-eee0-4a61-8521-01ffc7dfe713)"
+      "delivery": "main chat (d9bda939-eee0-4a61-8521-01ffc7dfe713)",
+      "world": "The Foundation Lane — SCROLL VERSE LLC's federal registration",
+      "evolution": "Evolves a pending validation toward a UEI and a finished registration; enhances the task of the entity standing complete in every system that asks."
     },
     {
       "id": "share-all-places-daily",
@@ -196,7 +220,9 @@
       "enabled": false,
       "owner": "goal:super-scrollverse-site",
       "purpose": "Share the next ScrollVerse site in the daily rotation across the Facebook profile and Instagram @chaishill and @chasedreamz_management, with the full site list appended.",
-      "delivery": "main chat (d9bda939-eee0-4a61-8521-01ffc7dfe713)"
+      "delivery": "main chat (d9bda939-eee0-4a61-8521-01ffc7dfe713)",
+      "world": "The Public Square — the rotation of ScrollVerse's live sites across the founder's socials",
+      "evolution": "Evolves the world's surface day by day, one site at a time; enhances the task of every door being shown, in turn, to everyone."
     },
     {
       "id": "sovereign-empire-anime-daily",
@@ -210,7 +236,9 @@
       "enabled": true,
       "owner": null,
       "purpose": "Deliver the next Sovereign Empire anime episode each morning; removes itself after Episode 8 (Fri 4 Dec 2026).",
-      "delivery": "main chat (d9bda939-eee0-4a61-8521-01ffc7dfe713)"
+      "delivery": "main chat (d9bda939-eee0-4a61-8521-01ffc7dfe713)",
+      "world": "Sovereign Empire — the Sovereign Architect's anime lane",
+      "evolution": "Evolves the Architect's city one episode each morning; enhances the task of a world built in the open, under her own name."
     },
     {
       "id": "storybook-format-weekly-build",
@@ -227,7 +255,9 @@
       "enabled": true,
       "owner": "goal:storybooks-publication-and-protection",
       "purpose": "Build the next storybook in census order through the full flagship format pipeline — one book per week, perpetual queue.",
-      "delivery": "main chat (d9bda939-eee0-4a61-8521-01ffc7dfe713)"
+      "delivery": "main chat (d9bda939-eee0-4a61-8521-01ffc7dfe713)",
+      "world": "The Storybook Vault — the flagship-format book queue",
+      "evolution": "Evolves the library one book a week through the full pipeline; enhances the task of every recovered story standing as a registered, fingerprinted artifact."
     },
     {
       "id": "throne-warden-anime-daily",
@@ -241,7 +271,9 @@
       "enabled": true,
       "owner": "goal:throne-warden-anime-series",
       "purpose": "Run the next Throne Warden anime episode each morning; removes itself after Episode 8 (Sat 5 Dec 2026).",
-      "delivery": "main chat (d9bda939-eee0-4a61-8521-01ffc7dfe713)"
+      "delivery": "main chat (d9bda939-eee0-4a61-8521-01ffc7dfe713)",
+      "world": "Throne Warden — Aurion's anime lane",
+      "evolution": "Evolves the Warden's watch one episode each morning; enhances the task of the ninth pedestal's story told to its end."
     },
     {
       "id": "transmissions-weekly-episode",
@@ -260,7 +292,9 @@
       "enabled": true,
       "owner": "goal:scrollverse-transmissions-podcast",
       "purpose": "Produce one ScrollVerse Transmissions podcast episode per run from the rotating angle slate and publish it through the feed lane.",
-      "delivery": "main chat (d9bda939-eee0-4a61-8521-01ffc7dfe713)"
+      "delivery": "main chat (d9bda939-eee0-4a61-8521-01ffc7dfe713)",
+      "world": "ScrollVerse Transmissions — the podcast of the empire, many angles, many voices",
+      "evolution": "Evolves the conversation three episodes a week, lane by lane; enhances the task of the record being heard, not only kept."
     },
     {
       "id": "unclaimed-property-quarterly",
@@ -277,7 +311,9 @@
       "enabled": false,
       "owner": "goal:keep-the-change-system",
       "purpose": "Quarterly recheck of NJ + NY official unclaimed-property searches for Chais Hill and his LLCs; never files a claim — claiming is the founder's hand only.",
-      "delivery": null
+      "delivery": null,
+      "world": "Keep the Change — the founder's unclaimed-property watch over New Jersey and New York",
+      "evolution": "Evolves the search record quarter by quarter against the official rolls; enhances the task of what is his never sitting unclaimed and unnoticed."
     },
     {
       "id": "youtube-studio-pilot-watch",
@@ -294,7 +330,9 @@
       "enabled": true,
       "owner": "goal:scrollverse-transmissions-podcast",
       "purpose": "Check YouTube Studio weekly for the 'Request to create a new channel' pilot option appearing for the founder's account; reports only when it appears.",
-      "delivery": "main chat (d9bda939-eee0-4a61-8521-01ffc7dfe713)"
+      "delivery": "main chat (d9bda939-eee0-4a61-8521-01ffc7dfe713)",
+      "world": "The Video Lane — the road back to a YouTube channel for the house",
+      "evolution": "Evolves a closed door toward its pilot opening, checked weekly; enhances the task of the request being made the day the door opens."
     }
   ],
   "runtime_managed": [
@@ -608,5 +646,6 @@
       "enabled": true,
       "purpose": "Runtime-managed system job (profile image maintenance). Not a house schedule; listed for completeness, governed by the runtime."
     }
-  ]
+  ],
+  "updated": "2026-11-29"
 }
