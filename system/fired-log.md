@@ -7,3 +7,4 @@ version · enabled-schedule count · the standing line "instruction channel live
 
 - seeded 29 Nov 2026 — awaiting first fire
 - 2026-11-29T16:55:52Z · trigger: workflow_dispatch · registry v1.1 · enabled schedules: 15 · instruction channel live
+- 2026-11-29T17:08:07Z · trigger: schedule · registry v1.1 · enabled schedules: 15 · instruction channel live
