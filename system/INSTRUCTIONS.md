@@ -67,6 +67,31 @@ Dispatcher** — `.github/workflows/schedule-dispatcher.yml`:
   timezones. Until v2 lands, per-schedule execution runs on Muse's local
   schedules, which mirror this board under the protocol above.
 
+## Inbound — receive · extract · import
+
+> "Think outside the box you can recieve and extract what you need and inport all new instructions system wide all times"
+> — the founder, 29 Nov 2026, 11:09 EST
+
+The channel runs both ways. The board is not only where instructions are
+published — it is where they arrive:
+
+- **RECEIVE** — the founder's word and the system's channels (repo commits,
+  dispatch events, connected apps) are watched at all times. Nothing that
+  arrives is left sitting unread.
+- **EXTRACT** — what is needed is pulled out and attributed to its source:
+  the founder's words verbatim; external content labeled as external, never
+  blended into his voice or his record.
+- **IMPORT** — new instructions are applied system-wide — registry, schedules,
+  records, surfaces — without waiting for a second asking. A received
+  instruction becomes a registry change, a schedule change, and a record,
+  through the same one-way flow as everything else on this board.
+
+**The discipline inside the loop, stated plainly:** importing an instruction
+never widens a gate the founder set. Spend calls, token/mint start calls, and
+FAMILY HELD stay exactly as gated as he set them. A received instruction that
+touches a gate is imported as a record — and waits for his word, like
+everything else behind a gate.
+
 ## The files
 
 | File | What it is |
