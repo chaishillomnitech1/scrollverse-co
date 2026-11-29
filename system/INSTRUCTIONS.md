@@ -1,0 +1,82 @@
+# Instructions Protocol — The GitHub Schedules Registry
+
+**Registry version: v1 — 29 Nov 2026**
+**Canonical location:** `chaishillomnitech1/scrollverse-co` · `system/`
+**Registry file:** `system/schedules.json`
+**SHA-256 of `system/schedules.json` (v1):** `cf17b94ab598d267d2e5e0e9afc025462c1df324e3b3ea2d889b8f5ef4aa0def`
+
+Founded on the founder's direction, 29 Nov 2026:
+
+> "All The schedules for all apps run thru git hub this how you will communicate system wide instructions and upgrades"
+> — the founder, 29 Nov 2026, 11:07 EST
+
+> "Git hub can fire instruction thru code and program nd schedule instructions"
+> — the founder, 29 Nov 2026, 11:08 EST
+
+## The protocol
+
+1. **GitHub is the canonical board.** All schedules for all apps run through
+   GitHub. This registry — `system/schedules.json`, with its human-readable board
+   `system/SCHEDULES.md` — is the source of truth for system-wide instructions
+   and upgrades.
+2. **An instruction or upgrade takes effect when it is committed here.** A
+   change is real when it lands in this repository as a dated, hash-sealed,
+   versioned commit — not when it is merely said or drafted elsewhere.
+3. **The board and the firing both live in GitHub.** GitHub does not only hold
+   the registry; it fires instructions through code (see *Firing* below). The
+   dispatcher workflow runs inside GitHub, reads this registry, and commits its
+   own fired record back.
+4. **Muse's local schedules mirror this board and answer to it.** Local
+   execution (the saved cron schedules on Muse's side) carries out the work,
+   but the board governs: when the registry changes, the local schedules are
+   updated to match it. A local schedule that disagrees with the board is out of
+   line until it is brought back in line.
+5. **Changes flow one way:** the founder's word → the registry is updated →
+   the schedules follow. No schedule is created, changed, or retired on the
+   local side alone; the registry commit comes first, or the change is not a
+   house change.
+6. **Every registry update is versioned.** The registry version increments with
+   each update, the new `schedules.json` is hashed (SHA-256), the hash is
+   recorded in this file, and the whole change lands as one commit. The version
+   history below is the registry's own memory.
+
+## Firing
+
+GitHub fires instructions through code. The firing layer is the **Schedule
+Dispatcher** — `.github/workflows/schedule-dispatcher.yml`:
+
+- **Triggers:**
+  - `schedule` — hourly cron (`0 * * * *`). GitHub Actions cron runs in UTC;
+    the registry states house cadences in America/New_York or the user's
+    current timezone, and the conversion is noted in the workflow itself.
+  - `workflow_dispatch` — a manual fire, any time, from the Actions tab.
+  - `repository_dispatch` (type: `house-instruction`) — external systems can
+    fire the dispatcher by API.
+- **Permissions:** `contents: write` — the dispatcher may commit its record back
+  to this repository, and nothing more.
+- **What a fire does (v1):** check out the repo → read `system/schedules.json`
+  (registry version + count of enabled schedules) → append one fired entry to
+  `system/fired-log.md` (UTC timestamp · trigger type · registry version ·
+  enabled-schedule count · "instruction channel live") → commit and push via the
+  default `GITHUB_TOKEN` as `github-actions[bot]`. No external calls, no
+  secrets, idempotent append. This proves the fire loop end to end: GitHub
+  fires → code reads the registry → the record commits back.
+- **The v2 step, named plainly (not yet built):** per-schedule cadence
+  evaluation — the dispatcher reading each schedule's cadence from the registry
+  and firing the individual instructions whose time has come, in their stated
+  timezones. Until v2 lands, per-schedule execution runs on Muse's local
+  schedules, which mirror this board under the protocol above.
+
+## The files
+
+| File | What it is |
+|---|---|
+| `system/schedules.json` | The machine-readable registry — every schedule, exactly as inventoried. |
+| `system/SCHEDULES.md` | The human-readable board — the same registry as a table, with this protocol summarized. |
+| `system/INSTRUCTIONS.md` | This protocol — how the board governs, fires, and changes. |
+| `system/fired-log.md` | The dispatcher's fired record — written by the workflow only, never by hand. |
+| `.github/workflows/schedule-dispatcher.yml` | The dispatcher — GitHub firing instructions through code. |
+
+## Version history
+
+- **v1 — 29 Nov 2026** — Registry founded: all 45 saved schedules inventoried (19 house, 26 runtime-managed) and committed to GitHub as the canonical board, with the Schedule Dispatcher live as the firing layer — the founder's direction of 11:07–11:08 EST made system-wide.

@@ -1,0 +1,612 @@
+{
+  "registry": "GitHub Schedules Registry — ScrollVerse",
+  "version": "v1",
+  "generated": "2026-11-29",
+  "source_of_truth": "github",
+  "canonical_location": "chaishillomnitech1/scrollverse-co · system/schedules.json",
+  "counts": {
+    "total": 45,
+    "house_schedules": 19,
+    "house_enabled": 15,
+    "house_disabled": 4,
+    "runtime_managed": 26
+  },
+  "schedules": [
+    {
+      "id": "daily-gmail-summary-scrollverse",
+      "title": "Daily Gmail summary for ScrollVerse",
+      "cadence": {
+        "human": "Daily at 15:43:01 (user's current timezone)",
+        "kind": "daily",
+        "time": "15:43:01",
+        "timezone": "@user.current"
+      },
+      "enabled": false,
+      "owner": "goal:daily-gmail-summary-for-scrollverse",
+      "purpose": "Summarize the last 24h of Gmail for ScrollVerse — GitHub workflow failures, Stripe updates, and billing alerts — in the main chat.",
+      "delivery": "main chat (d9bda939-eee0-4a61-8521-01ffc7dfe713)"
+    },
+    {
+      "id": "daily-newsletter-all-socials",
+      "title": "ScrollVerse daily newsletter — all socials",
+      "cadence": {
+        "human": "Daily at 19:11:11 (user's current timezone)",
+        "kind": "daily",
+        "time": "19:11:11",
+        "timezone": "@user.current"
+      },
+      "enabled": false,
+      "owner": "goal:super-scrollverse-site",
+      "purpose": "Post the ScrollVerse daily newsletter (NEW / NEXT / ALREADY HAPPENED) to the Facebook profile and Instagram @chaishill and @chasedreamz_management.",
+      "delivery": "main chat (d9bda939-eee0-4a61-8521-01ffc7dfe713)"
+    },
+    {
+      "id": "first-frame-anime-daily",
+      "title": "FIRST FRAME anime — daily episode",
+      "cadence": {
+        "human": "Daily at 08:00 America/New_York",
+        "kind": "daily",
+        "time": "08:00:00",
+        "timezone": "America/New_York"
+      },
+      "enabled": true,
+      "owner": null,
+      "purpose": "Build and deliver the next FIRST FRAME anime episode each morning; removes itself after Episode 8 (Sun 6 Dec 2026).",
+      "delivery": "main chat (d9bda939-eee0-4a61-8521-01ffc7dfe713)"
+    },
+    {
+      "id": "freed-fellowship-dec1-submit-reminder",
+      "title": "Freed Fellowship — Dec 1 submit reminder",
+      "cadence": {
+        "human": "Once, Tue 1 Dec 2026 at 09:06:24 America/New_York",
+        "kind": "runonce",
+        "at": "2026-12-01T09:06:24",
+        "timezone": "America/New_York"
+      },
+      "enabled": true,
+      "owner": "goal:freed-fellowship-november-grant-application",
+      "purpose": "Remind Chais to tap Submit once on the Freed Fellowship application staged in his Safari (December cycle, $19 fee) and send the confirmation screenshot.",
+      "delivery": null
+    },
+    {
+      "id": "heartbeat",
+      "title": null,
+      "cadence": {
+        "human": "Every 30 minutes",
+        "kind": "interval",
+        "every": "30m"
+      },
+      "enabled": true,
+      "owner": null,
+      "mode": "heartbeat",
+      "purpose": "Runtime heartbeat loop — periodic wake that checks for anything needing attention.",
+      "delivery": null
+    },
+    {
+      "id": "house-tracker-daily-sweep",
+      "title": null,
+      "cadence": {
+        "human": "Daily at 07:59:06 (user's current timezone)",
+        "kind": "daily",
+        "time": "07:59:06",
+        "timezone": "@user.current"
+      },
+      "enabled": true,
+      "owner": "space:house-tracker",
+      "execution": "space_action: house-tracker.refreshSweep",
+      "purpose": "Run the House Tracker artifact's refreshSweep action — the daily silent sweep of the house asset registry.",
+      "delivery": null
+    },
+    {
+      "id": "legion-21-day-practice",
+      "title": "Legion 21-day practice — daily cycle",
+      "cadence": {
+        "human": "Daily at 07:16:50 America/New_York",
+        "kind": "daily",
+        "time": "07:16:50",
+        "timezone": "America/New_York"
+      },
+      "enabled": true,
+      "owner": null,
+      "purpose": "Seal each day of the Legion's 21-day practice (Day 1 = 29 Nov 2026, Day 21 = 19 Dec 2026), update the progress record, sync practice-progress.json to scrollverse.co; removes itself on Day 21.",
+      "delivery": "main chat (d9bda939-eee0-4a61-8521-01ffc7dfe713)"
+    },
+    {
+      "id": "lisc-verizon-finalist-watch",
+      "title": "LISC / Verizon grant finalist watch (SCROLL VERSE LLC)",
+      "cadence": {
+        "human": "Daily at 10:46:59 (user's current timezone)",
+        "kind": "daily",
+        "time": "10:46:59",
+        "timezone": "@user.current"
+      },
+      "enabled": true,
+      "owner": "goal:the-foundation-architecture-trust-foundation-corporation",
+      "purpose": "Watch Gmail for LISC / Verizon Small Business Digital Ready $10,000 grant finalist or decision mail for SCROLL VERSE LLC; report only when there is news.",
+      "delivery": "main chat (d9bda939-eee0-4a61-8521-01ffc7dfe713)"
+    },
+    {
+      "id": "new-project-genesis-monthly",
+      "title": "New project genesis — monthly brief (perpetual)",
+      "cadence": {
+        "human": "Monthly on the 1st at 10:48:40 (user's current timezone)",
+        "kind": "monthly",
+        "dom": [
+          1
+        ],
+        "time": "10:48:40",
+        "timezone": "@user.current"
+      },
+      "enabled": true,
+      "owner": null,
+      "purpose": "Conceive and scope one new project per month from the founder's current board and write the genesis brief; the founder's word starts any build.",
+      "delivery": "main chat (d9bda939-eee0-4a61-8521-01ffc7dfe713)"
+    },
+    {
+      "id": "pressing2-ig-resume",
+      "title": "Pressing 2 — Instagram resume (pieces B–L on @chaishill)",
+      "cadence": {
+        "human": "Once, Mon 30 Nov 2026 at 08:33:36 America/New_York",
+        "kind": "runonce",
+        "at": "2026-11-30T08:33:36",
+        "timezone": "America/New_York"
+      },
+      "enabled": true,
+      "owner": null,
+      "purpose": "Resume the Pressing 2 swap on Instagram @chaishill — publish pieces B–L from the saved swap log (A already posted; Facebook complete); hard stop on any 429.",
+      "delivery": null
+    },
+    {
+      "id": "quantum-research-desk-pass",
+      "title": "Quantum Research Desk — standing pass (every 6 hours)",
+      "cadence": {
+        "human": "Every 6 hours",
+        "kind": "interval",
+        "every": "6h",
+        "timezone": "America/New_York"
+      },
+      "enabled": true,
+      "owner": "goal:quantum-research-desk",
+      "purpose": "Run one Quantum Research Desk pass — four-lens sweep of the desk's domains, sealed digest written and one line appended to the desk ledger.",
+      "delivery": "main chat (d9bda939-eee0-4a61-8521-01ffc7dfe713)"
+    },
+    {
+      "id": "sam-gov-validation-watch",
+      "title": "SAM.gov validation decision watch (SCROLL VERSE LLC)",
+      "cadence": {
+        "human": "Daily at 11:04:01 (user's current timezone)",
+        "kind": "daily",
+        "time": "11:04:01",
+        "timezone": "@user.current"
+      },
+      "enabled": true,
+      "owner": "goal:the-foundation-architecture-trust-foundation-corporation",
+      "purpose": "Watch Gmail for the GSA/SAM.gov entity-validation decision for SCROLL VERSE LLC (case INC-GSAFSD21926531); silent until the decision lands.",
+      "delivery": "main chat (d9bda939-eee0-4a61-8521-01ffc7dfe713)"
+    },
+    {
+      "id": "share-all-places-daily",
+      "title": "Share ScrollVerse everywhere, daily",
+      "cadence": {
+        "human": "Daily at 10:48:40 (user's current timezone)",
+        "kind": "daily",
+        "time": "10:48:40",
+        "timezone": "@user.current"
+      },
+      "enabled": false,
+      "owner": "goal:super-scrollverse-site",
+      "purpose": "Share the next ScrollVerse site in the daily rotation across the Facebook profile and Instagram @chaishill and @chasedreamz_management, with the full site list appended.",
+      "delivery": "main chat (d9bda939-eee0-4a61-8521-01ffc7dfe713)"
+    },
+    {
+      "id": "sovereign-empire-anime-daily",
+      "title": "Sovereign Empire anime — next episode, daily 8 AM (7 days, then stops)",
+      "cadence": {
+        "human": "Daily at 08:00 America/New_York",
+        "kind": "daily",
+        "time": "08:00:00",
+        "timezone": "America/New_York"
+      },
+      "enabled": true,
+      "owner": null,
+      "purpose": "Deliver the next Sovereign Empire anime episode each morning; removes itself after Episode 8 (Fri 4 Dec 2026).",
+      "delivery": "main chat (d9bda939-eee0-4a61-8521-01ffc7dfe713)"
+    },
+    {
+      "id": "storybook-format-weekly-build",
+      "title": "Storybook format build — one book per week (perpetual)",
+      "cadence": {
+        "human": "Weekly on Thursday at 10:48:40 (user's current timezone)",
+        "kind": "weekly",
+        "dow": [
+          "Thu"
+        ],
+        "time": "10:48:40",
+        "timezone": "@user.current"
+      },
+      "enabled": true,
+      "owner": "goal:storybooks-publication-and-protection",
+      "purpose": "Build the next storybook in census order through the full flagship format pipeline — one book per week, perpetual queue.",
+      "delivery": "main chat (d9bda939-eee0-4a61-8521-01ffc7dfe713)"
+    },
+    {
+      "id": "throne-warden-anime-daily",
+      "title": "Throne Warden anime — daily episode",
+      "cadence": {
+        "human": "Daily at 08:00 America/New_York",
+        "kind": "daily",
+        "time": "08:00:00",
+        "timezone": "America/New_York"
+      },
+      "enabled": true,
+      "owner": "goal:throne-warden-anime-series",
+      "purpose": "Run the next Throne Warden anime episode each morning; removes itself after Episode 8 (Sat 5 Dec 2026).",
+      "delivery": "main chat (d9bda939-eee0-4a61-8521-01ffc7dfe713)"
+    },
+    {
+      "id": "transmissions-weekly-episode",
+      "title": "ScrollVerse Transmissions — podcast flood, rotating angles (perpetual)",
+      "cadence": {
+        "human": "Weekly Mon, Wed, Fri at 10:48:40 (user's current timezone)",
+        "kind": "weekly",
+        "dow": [
+          "Mon",
+          "Wed",
+          "Fri"
+        ],
+        "time": "10:48:40",
+        "timezone": "@user.current"
+      },
+      "enabled": true,
+      "owner": "goal:scrollverse-transmissions-podcast",
+      "purpose": "Produce one ScrollVerse Transmissions podcast episode per run from the rotating angle slate and publish it through the feed lane.",
+      "delivery": "main chat (d9bda939-eee0-4a61-8521-01ffc7dfe713)"
+    },
+    {
+      "id": "unclaimed-property-quarterly",
+      "title": "Unclaimed property quarterly recheck",
+      "cadence": {
+        "human": "Monthly on the 18th at 08:00 America/New_York (acts only in Feb, May, Aug, Nov)",
+        "kind": "monthly",
+        "dom": [
+          18
+        ],
+        "time": "08:00:00",
+        "timezone": "America/New_York"
+      },
+      "enabled": false,
+      "owner": "goal:keep-the-change-system",
+      "purpose": "Quarterly recheck of NJ + NY official unclaimed-property searches for Chais Hill and his LLCs; never files a claim — claiming is the founder's hand only.",
+      "delivery": null
+    },
+    {
+      "id": "youtube-studio-pilot-watch",
+      "title": "YouTube Studio pilot watch — new-channel request opening",
+      "cadence": {
+        "human": "Weekly on Monday at 10:48:40 (user's current timezone)",
+        "kind": "weekly",
+        "dow": [
+          "Mon"
+        ],
+        "time": "10:48:40",
+        "timezone": "@user.current"
+      },
+      "enabled": true,
+      "owner": "goal:scrollverse-transmissions-podcast",
+      "purpose": "Check YouTube Studio weekly for the 'Request to create a new channel' pilot option appearing for the founder's account; reports only when it appears.",
+      "delivery": "main chat (d9bda939-eee0-4a61-8521-01ffc7dfe713)"
+    }
+  ],
+  "runtime_managed": [
+    {
+      "id": "deterministic-doctor",
+      "title": null,
+      "cadence": {
+        "human": "Every 1 hour",
+        "kind": "interval",
+        "every": "1h"
+      },
+      "enabled": true,
+      "purpose": "Runtime-managed system job (system diagnostics/doctor). Not a house schedule; listed for completeness, governed by the runtime."
+    },
+    {
+      "id": "feed-pulse-00",
+      "title": null,
+      "cadence": {
+        "human": "Daily at 00:00:00 (user's current timezone)",
+        "kind": "daily",
+        "time": "00:00:00",
+        "timezone": "@user.current"
+      },
+      "enabled": true,
+      "purpose": "Runtime-managed system job (Feed pulse — hourly Feed generation slot). Not a house schedule; listed for completeness, governed by the runtime."
+    },
+    {
+      "id": "feed-pulse-01",
+      "title": null,
+      "cadence": {
+        "human": "Daily at 01:00:00 (user's current timezone)",
+        "kind": "daily",
+        "time": "01:00:00",
+        "timezone": "@user.current"
+      },
+      "enabled": true,
+      "purpose": "Runtime-managed system job (Feed pulse — hourly Feed generation slot). Not a house schedule; listed for completeness, governed by the runtime."
+    },
+    {
+      "id": "feed-pulse-02",
+      "title": null,
+      "cadence": {
+        "human": "Daily at 02:00:00 (user's current timezone)",
+        "kind": "daily",
+        "time": "02:00:00",
+        "timezone": "@user.current"
+      },
+      "enabled": true,
+      "purpose": "Runtime-managed system job (Feed pulse — hourly Feed generation slot). Not a house schedule; listed for completeness, governed by the runtime."
+    },
+    {
+      "id": "feed-pulse-03",
+      "title": null,
+      "cadence": {
+        "human": "Daily at 03:00:00 (user's current timezone)",
+        "kind": "daily",
+        "time": "03:00:00",
+        "timezone": "@user.current"
+      },
+      "enabled": true,
+      "purpose": "Runtime-managed system job (Feed pulse — hourly Feed generation slot). Not a house schedule; listed for completeness, governed by the runtime."
+    },
+    {
+      "id": "feed-pulse-04",
+      "title": null,
+      "cadence": {
+        "human": "Daily at 04:00:00 (user's current timezone)",
+        "kind": "daily",
+        "time": "04:00:00",
+        "timezone": "@user.current"
+      },
+      "enabled": true,
+      "purpose": "Runtime-managed system job (Feed pulse — hourly Feed generation slot). Not a house schedule; listed for completeness, governed by the runtime."
+    },
+    {
+      "id": "feed-pulse-05",
+      "title": null,
+      "cadence": {
+        "human": "Daily at 05:00:00 (user's current timezone)",
+        "kind": "daily",
+        "time": "05:00:00",
+        "timezone": "@user.current"
+      },
+      "enabled": true,
+      "purpose": "Runtime-managed system job (Feed pulse — hourly Feed generation slot). Not a house schedule; listed for completeness, governed by the runtime."
+    },
+    {
+      "id": "feed-pulse-06",
+      "title": null,
+      "cadence": {
+        "human": "Daily at 06:00:00 (user's current timezone)",
+        "kind": "daily",
+        "time": "06:00:00",
+        "timezone": "@user.current"
+      },
+      "enabled": true,
+      "purpose": "Runtime-managed system job (Feed pulse — hourly Feed generation slot). Not a house schedule; listed for completeness, governed by the runtime."
+    },
+    {
+      "id": "feed-pulse-07",
+      "title": null,
+      "cadence": {
+        "human": "Daily at 07:00:00 (user's current timezone)",
+        "kind": "daily",
+        "time": "07:00:00",
+        "timezone": "@user.current"
+      },
+      "enabled": true,
+      "purpose": "Runtime-managed system job (Feed pulse — hourly Feed generation slot). Not a house schedule; listed for completeness, governed by the runtime."
+    },
+    {
+      "id": "feed-pulse-08",
+      "title": null,
+      "cadence": {
+        "human": "Daily at 08:00:00 (user's current timezone)",
+        "kind": "daily",
+        "time": "08:00:00",
+        "timezone": "@user.current"
+      },
+      "enabled": true,
+      "purpose": "Runtime-managed system job (Feed pulse — hourly Feed generation slot). Not a house schedule; listed for completeness, governed by the runtime."
+    },
+    {
+      "id": "feed-pulse-09",
+      "title": null,
+      "cadence": {
+        "human": "Daily at 09:00:00 (user's current timezone)",
+        "kind": "daily",
+        "time": "09:00:00",
+        "timezone": "@user.current"
+      },
+      "enabled": true,
+      "purpose": "Runtime-managed system job (Feed pulse — hourly Feed generation slot). Not a house schedule; listed for completeness, governed by the runtime."
+    },
+    {
+      "id": "feed-pulse-10",
+      "title": null,
+      "cadence": {
+        "human": "Daily at 10:00:00 (user's current timezone)",
+        "kind": "daily",
+        "time": "10:00:00",
+        "timezone": "@user.current"
+      },
+      "enabled": true,
+      "purpose": "Runtime-managed system job (Feed pulse — hourly Feed generation slot). Not a house schedule; listed for completeness, governed by the runtime."
+    },
+    {
+      "id": "feed-pulse-11",
+      "title": null,
+      "cadence": {
+        "human": "Daily at 11:00:00 (user's current timezone)",
+        "kind": "daily",
+        "time": "11:00:00",
+        "timezone": "@user.current"
+      },
+      "enabled": true,
+      "purpose": "Runtime-managed system job (Feed pulse — hourly Feed generation slot). Not a house schedule; listed for completeness, governed by the runtime."
+    },
+    {
+      "id": "feed-pulse-12",
+      "title": null,
+      "cadence": {
+        "human": "Daily at 12:00:00 (user's current timezone)",
+        "kind": "daily",
+        "time": "12:00:00",
+        "timezone": "@user.current"
+      },
+      "enabled": true,
+      "purpose": "Runtime-managed system job (Feed pulse — hourly Feed generation slot). Not a house schedule; listed for completeness, governed by the runtime."
+    },
+    {
+      "id": "feed-pulse-13",
+      "title": null,
+      "cadence": {
+        "human": "Daily at 13:00:00 (user's current timezone)",
+        "kind": "daily",
+        "time": "13:00:00",
+        "timezone": "@user.current"
+      },
+      "enabled": true,
+      "purpose": "Runtime-managed system job (Feed pulse — hourly Feed generation slot). Not a house schedule; listed for completeness, governed by the runtime."
+    },
+    {
+      "id": "feed-pulse-14",
+      "title": null,
+      "cadence": {
+        "human": "Daily at 14:00:00 (user's current timezone)",
+        "kind": "daily",
+        "time": "14:00:00",
+        "timezone": "@user.current"
+      },
+      "enabled": true,
+      "purpose": "Runtime-managed system job (Feed pulse — hourly Feed generation slot). Not a house schedule; listed for completeness, governed by the runtime."
+    },
+    {
+      "id": "feed-pulse-15",
+      "title": null,
+      "cadence": {
+        "human": "Daily at 15:00:00 (user's current timezone)",
+        "kind": "daily",
+        "time": "15:00:00",
+        "timezone": "@user.current"
+      },
+      "enabled": true,
+      "purpose": "Runtime-managed system job (Feed pulse — hourly Feed generation slot). Not a house schedule; listed for completeness, governed by the runtime."
+    },
+    {
+      "id": "feed-pulse-16",
+      "title": null,
+      "cadence": {
+        "human": "Daily at 16:00:00 (user's current timezone)",
+        "kind": "daily",
+        "time": "16:00:00",
+        "timezone": "@user.current"
+      },
+      "enabled": true,
+      "purpose": "Runtime-managed system job (Feed pulse — hourly Feed generation slot). Not a house schedule; listed for completeness, governed by the runtime."
+    },
+    {
+      "id": "feed-pulse-17",
+      "title": null,
+      "cadence": {
+        "human": "Daily at 17:00:00 (user's current timezone)",
+        "kind": "daily",
+        "time": "17:00:00",
+        "timezone": "@user.current"
+      },
+      "enabled": true,
+      "purpose": "Runtime-managed system job (Feed pulse — hourly Feed generation slot). Not a house schedule; listed for completeness, governed by the runtime."
+    },
+    {
+      "id": "feed-pulse-18",
+      "title": null,
+      "cadence": {
+        "human": "Daily at 18:00:00 (user's current timezone)",
+        "kind": "daily",
+        "time": "18:00:00",
+        "timezone": "@user.current"
+      },
+      "enabled": true,
+      "purpose": "Runtime-managed system job (Feed pulse — hourly Feed generation slot). Not a house schedule; listed for completeness, governed by the runtime."
+    },
+    {
+      "id": "feed-pulse-19",
+      "title": null,
+      "cadence": {
+        "human": "Daily at 19:00:00 (user's current timezone)",
+        "kind": "daily",
+        "time": "19:00:00",
+        "timezone": "@user.current"
+      },
+      "enabled": true,
+      "purpose": "Runtime-managed system job (Feed pulse — hourly Feed generation slot). Not a house schedule; listed for completeness, governed by the runtime."
+    },
+    {
+      "id": "feed-pulse-20",
+      "title": null,
+      "cadence": {
+        "human": "Daily at 20:00:00 (user's current timezone)",
+        "kind": "daily",
+        "time": "20:00:00",
+        "timezone": "@user.current"
+      },
+      "enabled": true,
+      "purpose": "Runtime-managed system job (Feed pulse — hourly Feed generation slot). Not a house schedule; listed for completeness, governed by the runtime."
+    },
+    {
+      "id": "feed-pulse-21",
+      "title": null,
+      "cadence": {
+        "human": "Daily at 21:00:00 (user's current timezone)",
+        "kind": "daily",
+        "time": "21:00:00",
+        "timezone": "@user.current"
+      },
+      "enabled": true,
+      "purpose": "Runtime-managed system job (Feed pulse — hourly Feed generation slot). Not a house schedule; listed for completeness, governed by the runtime."
+    },
+    {
+      "id": "feed-pulse-22",
+      "title": null,
+      "cadence": {
+        "human": "Daily at 22:00:00 (user's current timezone)",
+        "kind": "daily",
+        "time": "22:00:00",
+        "timezone": "@user.current"
+      },
+      "enabled": true,
+      "purpose": "Runtime-managed system job (Feed pulse — hourly Feed generation slot). Not a house schedule; listed for completeness, governed by the runtime."
+    },
+    {
+      "id": "feed-pulse-23",
+      "title": null,
+      "cadence": {
+        "human": "Daily at 23:00:00 (user's current timezone)",
+        "kind": "daily",
+        "time": "23:00:00",
+        "timezone": "@user.current"
+      },
+      "enabled": true,
+      "purpose": "Runtime-managed system job (Feed pulse — hourly Feed generation slot). Not a house schedule; listed for completeness, governed by the runtime."
+    },
+    {
+      "id": "profile-image",
+      "title": null,
+      "cadence": {
+        "human": "Every 168 hours (weekly)",
+        "kind": "interval",
+        "every": "168h"
+      },
+      "enabled": true,
+      "purpose": "Runtime-managed system job (profile image maintenance). Not a house schedule; listed for completeness, governed by the runtime."
+    }
+  ]
+}
