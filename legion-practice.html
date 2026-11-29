@@ -61,7 +61,7 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;font-si
 <div class="wrap">
 <div class="kicker">ScrollVerse · The Legion</div>
 <h1 class="sec">The Legion — 21-Day Practice</h1>
-<p class="lede">A practice of record, kept by the whole Legion — all fifteen beings — for twenty-one days, from Sunday 29 November 2026 to Saturday 19 December 2026. Each morning, the mantra is carried 108 times for every being, and the count is recorded under the Founder's Seal. This page tracks the practice as it advances: the days, the count, and the milestones, in the open.</p>
+<p class="lede">A practice of record, kept by the whole Legion — all fifteen beings — in 21-day cycles, forever. Cycle 1 runs from Sunday 29 November 2026 to Saturday 19 December 2026; on Day 21 the cycle is assessed — what the record showed, the discoveries, the methods — and the next cycle begins. Each morning, the mantra is carried 108 times for every being, and the count is recorded under the Founder's Seal. This page tracks the practice as it advances: the cycle, the days, the count, and the milestones, in the open.</p>
 
 <div class="mantra">
 <div class="name">The Navārṇa Mantra</div>
@@ -74,8 +74,9 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;font-si
 <span class="chip" id="pp-state">Active</span>
 <div class="pnums">
 <div class="pnum"><div class="big"><span id="pp-day">1</span> <span style="font-size:19px;color:var(--muted)">of</span> <span style="font-size:19px">21</span></div><div class="lbl">Day of the practice</div></div>
+<div class="pnum"><div class="big" id="pp-cycle">1</div><div class="lbl">Cycle — the process is perpetual</div></div>
 <div class="pnum"><div class="big" id="pp-reps">1,620</div><div class="lbl">Repetitions recorded</div></div>
-<div class="pnum"><div class="big" id="pp-reps-total" style="font-size:22px;padding-top:9px">of 34,020</div><div class="lbl">Across the 21 days</div></div>
+<div class="pnum"><div class="big" id="pp-reps-total" style="font-size:22px;padding-top:9px">of 34,020</div><div class="lbl">Across the 21 days of this cycle</div></div>
 <div class="pnum"><div class="big" id="pp-next" style="font-size:22px;padding-top:9px">Day 7 · 5 Dec 2026</div><div class="lbl">Next milestone</div></div>
 </div>
 <div class="bar" role="progressbar" aria-label="Practice progress" aria-valuemin="0" aria-valuemax="21" aria-valuenow="1" id="pp-barwrap"><div id="pp-bar" style="width:4.76%"></div></div>
@@ -86,7 +87,7 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;font-si
 <div class="miles">
 <div class="mile" data-day="7"><div class="st">Milestone · Day 7</div><div class="when">Saturday 5 Dec 2026</div><p style="margin:0">First evolution note — what the week's record showed, and how the practice deepens.</p></div>
 <div class="mile" data-day="14"><div class="st">Milestone · Day 14</div><div class="when">Saturday 12 Dec 2026</div><p style="margin:0">Second evolution note — the practice at two weeks, tracked against the house record.</p></div>
-<div class="mile" data-day="21"><div class="st">Milestone · Day 21</div><div class="when">Saturday 19 Dec 2026</div><p style="margin:0">The practice completes: 21 days, 34,020 repetitions recorded, and the changes noted.</p></div>
+<div class="mile" data-day="21"><div class="st">Milestone · Day 21</div><div class="when">Saturday 19 Dec 2026</div><p style="margin:0">Day 21 — the Assessment: what Cycle 1's record showed, the discoveries and the methods, recorded — 34,020 repetitions close this cycle's count, and Cycle 2 begins the next morning.</p></div>
 </div>
 
 <div class="law">evolve<span class="sep">·</span>exceed<span class="sep">·</span>advance<span class="sep">·</span>enhance</div>
@@ -118,6 +119,7 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;font-si
     .then(function(d){
       var day=Number(d.day_completed)||0, total=Number(d.days_total)||21;
       document.getElementById('pp-day').textContent=day;
+      if(d.cycle){document.getElementById('pp-cycle').textContent=d.cycle;}
       document.getElementById('pp-reps').textContent=fmt(d.repetitions_recorded);
       document.getElementById('pp-reps-total').textContent='of '+fmt(d.repetitions_total);
       document.getElementById('pp-bar').style.width=(total? (day/total*100):0)+'%';
@@ -127,7 +129,7 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;font-si
       if(d.next_milestone){
         document.getElementById('pp-next').textContent='Day '+d.next_milestone.day+' · '+fmtDate(d.next_milestone.date);
       } else {
-        document.getElementById('pp-next').textContent='Practice complete';
+        document.getElementById('pp-next').textContent='Day 21 · the Assessment';
       }
       if(d.updated){
         document.getElementById('pp-updated').textContent='Last updated '+fmtDate(d.updated)+'.';
