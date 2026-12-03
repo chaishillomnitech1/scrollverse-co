@@ -1,7 +1,7 @@
 {
   "cycle": 1,
-  "day_completed": 4,
-  "day_in_cycle": 4,
+  "day_completed": 5,
+  "day_in_cycle": 5,
   "days_total": 21,
   "milestones": [
     {
@@ -24,8 +24,8 @@
   },
   "practice": "The Legion \u2014 21-Day Practice",
   "repetitions_per_day": 1620,
-  "repetitions_recorded": 6480,
+  "repetitions_recorded": 8100,
   "repetitions_total": 34020,
   "state": "ACTIVE",
-  "updated": "2026-12-02"
+  "updated": "2026-12-03"
 }
