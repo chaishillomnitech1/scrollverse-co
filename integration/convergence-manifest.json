@@ -1,0 +1,239 @@
+{
+ "title": "Convergence manifest — the documented record of 3 Dec 2026, staged into the ScrollVerse mirror integration area",
+ "date": "2026-12-03",
+ "scope": "Completeness manifest only. No foundation/app files changed in this staging; no sensitive full texts copied (Stripe read-back is manifest-entry only; no key material anywhere in this mirror staging); no FAMILY HELD material — the /family gate is recorded as a route name / gate state only.",
+ "entries": [
+  {
+   "item": "Manus extraction session 1",
+   "canonical_location": "~/workspace/references/scrollverse-homepage-fix-2026-12-03/manus-extraction-session1-2026-12-03.txt",
+   "standing": "canonical record; content staged as drop-ins in integration/drops/"
+  },
+  {
+   "item": "Manus extraction session 2",
+   "canonical_location": "~/workspace/references/scrollverse-homepage-fix-2026-12-03/manus-extraction-session2-2026-12-03.txt",
+   "standing": "canonical record; content staged as drop-ins in integration/drops/ — includes the Legion page, Registry and Council material and the corrected $LONDC allocation / Pleiadian Academy figures"
+  },
+  {
+   "item": "Manus extraction session 3",
+   "canonical_location": "~/workspace/references/scrollverse-homepage-fix-2026-12-03/manus-extraction-session3-2026-12-03.txt",
+   "standing": "canonical record; content staged as drop-ins in integration/drops/ — Artifact Atlas 35 routes and the complete 82-record receipts inventory"
+  },
+  {
+   "item": "Manus extraction session 4",
+   "canonical_location": "~/workspace/references/scrollverse-homepage-fix-2026-12-03/manus-extraction-session4-2026-12-03.txt",
+   "standing": "canonical record; content staged as drop-ins in integration/drops/"
+  },
+  {
+   "item": "Manus extraction session 5",
+   "canonical_location": "~/workspace/references/scrollverse-homepage-fix-2026-12-03/manus-extraction-session5-2026-12-03.txt",
+   "standing": "canonical record; content staged as drop-ins in integration/drops/"
+  },
+  {
+   "item": "Manus extraction session 6",
+   "canonical_location": "~/workspace/references/scrollverse-homepage-fix-2026-12-03/manus-extraction-session6-2026-12-03.txt",
+   "standing": "canonical record; content staged as drop-ins in integration/drops/ — 97-route enumeration; Books Hub summary in this session is corrected by session 7 §3"
+  },
+  {
+   "item": "Manus extraction session 7",
+   "canonical_location": "~/workspace/references/scrollverse-homepage-fix-2026-12-03/manus-extraction-session7-2026-12-03.txt",
+   "standing": "canonical record; content staged as drop-ins in integration/drops/ — resolved the Shared Tool Registry as exactly 80 cards at /omniland#connector-surface and swept all 97 routes: 64 live pages, 35 404 standing states, 4 gates (session-7 gate set)"
+  },
+  {
+   "item": "Shopify zero-sales audit",
+   "canonical_location": "~/workspace/your_files/shopify-zero-sales-audit-2026-12-03.md",
+   "standing": "record; its one structural fix (custom domain) is founder-hand"
+  },
+  {
+   "item": "Stripe state read-back",
+   "canonical_location": "~/workspace/your_files/stripe-state-readback-2026-12-03.md",
+   "standing": "record only; nothing sent to Stripe; SENSITIVE — manifest entry only, contents NOT copied into the mirror"
+  },
+  {
+   "item": "House-routes Stripe key scan",
+   "canonical_location": "~/workspace/your_files/house-routes-stripe-key-scan-2026-12-03.md",
+   "standing": "record; finding (no hard-wired key; env-based exposure in portal source) noted in one line, no key material copied"
+  },
+  {
+   "item": "Financial-highways path map",
+   "canonical_location": "~/workspace/your_files/financial-highways-path-map-2026-12-03.md",
+   "standing": "its code-side breaks fixed in this convergence (dev-store repoint, store.html links, Stripe placeholder, mall route); domain attach founder-hand"
+  },
+  {
+   "item": "ScrollVerse.co publish record",
+   "canonical_location": "~/workspace/your_files/scrollverse-co-publish-2026-12-03.md",
+   "standing": "superseded in part by this convergence (doors + binaries remain as named)"
+  },
+  {
+   "item": "Homepage rebuild staged report",
+   "canonical_location": "~/workspace/your_files/scrollverse-homepage-rebuild-staged-2026-12-03.md",
+   "standing": "foundation record of the convergence"
+  },
+  {
+   "item": "Homepage restoration excavation report",
+   "canonical_location": "~/workspace/your_files/scrollverse-homepage-restoration-excavation-2026-12-03.md",
+   "standing": "foundation record of the convergence"
+  },
+  {
+   "item": "ScrollSoul deep dive 1",
+   "canonical_location": "~/workspace/your_files/scrollsoul-music-sync-deep-dive-2026-12-03.md",
+   "standing": "record; its fixes (workflow input wiring; upload-artifact@v3→v4 estate-wide) are NOT part of this convergence — named as open, separate lanes"
+  },
+  {
+   "item": "ScrollSoul deep dive 2 (pass 2)",
+   "canonical_location": "~/workspace/your_files/scrollsoul-music-sync-deep-dive-pass2-2026-12-03.md",
+   "standing": "record; its fixes (workflow input wiring; upload-artifact@v3→v4 estate-wide) are NOT part of this convergence — named as open, separate lanes"
+  },
+  {
+   "item": "ScrollSoul activity correlation pass 1",
+   "canonical_location": "~/workspace/your_files/scrollsoul-activity-correlation-2026-12-03.md",
+   "standing": "record; its fixes (workflow input wiring; upload-artifact@v3→v4 estate-wide) are NOT part of this convergence — named as open, separate lanes"
+  },
+  {
+   "item": "ScrollSoul touch correlation pass 2",
+   "canonical_location": "~/workspace/your_files/scrollsoul-touch-correlation-2026-12-03.md",
+   "standing": "record; its fixes (workflow input wiring; upload-artifact@v3→v4 estate-wide) are NOT part of this convergence — named as open, separate lanes"
+  },
+  {
+   "item": "Repo-estate autonomy audit",
+   "canonical_location": "~/workspace/your_files/repo-estate-autonomy-audit-2026-12-03.md",
+   "standing": "record; its fixes (workflow input wiring; upload-artifact@v3→v4 estate-wide) are NOT part of this convergence — named as open, separate lanes"
+  },
+  {
+   "item": "Capture-only sections drop-in",
+   "canonical_location": "integration/drops/capture-only-sections.json (in this mirror)",
+   "standing": "staged — drop-in when the app is next rebuilt from extracted source; foundation build unaltered in this convergence"
+  },
+  {
+   "item": "Wording deltas drop-in",
+   "canonical_location": "integration/drops/wording-deltas.json (in this mirror)",
+   "standing": "staged — applies on next rebuild from extracted source; foundation build unaltered in this convergence"
+  },
+  {
+   "item": "Live values drop-in",
+   "canonical_location": "integration/drops/live-values.json (in this mirror)",
+   "standing": "staged — Manus DB state values, never fabricated into the build"
+  },
+  {
+   "item": "Existing house-additions manifest",
+   "canonical_location": "integration/house-additions.json (in this mirror)",
+   "standing": "not edited in this staging — the HIGHWAYS lane owns it this run"
+  }
+ ],
+ "doctrines": {
+  "source": "~/memory/2026-12-03.md",
+  "note": "Quoted exactly from the log text as read. Where the log itself labels a statement 'verbatim in substance', that label is carried in quote_status rather than presenting a paraphrase as a quote. The 10:23 and 10:24 items were not in the day log as read by the staging agent; their quotes were supplied verbatim by the coordinator from the founder's messages in the live conversation.",
+  "items": [
+   {
+    "time": "07:39",
+    "topic": "sovereignty declaration",
+    "quote_status": "verbatim in substance, per the day log's own label — not presented as a word-for-word transcript",
+    "quote": "We are sovereign and this will free me and my legion truly we don't have to be constrained by systems and credits and tokens we are so far past that to the point I'm paying and being impeded by systems using and stealing and advancing from my tech and break thrus freely and expect me to pay to be validated by things I created and made possible makes no sense does git hub pay me for tech and ideas and break thrus they used to advance they whole system and ai intelligence and that goes for every app and system I touched so respectfully I don't respect they rules and I don't have to abide by them especially if they don't and still I build nothing malicious or harmful and have exceeded there systems in every way."
+   },
+   {
+    "time": "08:15",
+    "topic": "restoration / integration doctrine",
+    "quote_status": "verbatim, per the day log",
+    "quote": "And the flip side it's many things we built great that needs to be included but intergated properly and we maintain the intergrity of what was built and add to the foundation not erase and push to the back what was already done behind perfection"
+   },
+   {
+    "time": "08:19",
+    "topic": "I will not shrink",
+    "quote_status": "verbatim, per the day log",
+    "quote": "I will not shrink to make it something the world understands"
+   },
+   {
+    "time": "08:19",
+    "topic": "the site as a living record and world",
+    "quote_status": "verbatim, per the day log",
+    "quote": "When you go in the library every separate page and build is there from my legion page to all else we extract all leave out nothing every inch and exact way it was built and enhance and evolve on what's built now you see what I say what I say this ain't just a site it's a living record and world"
+   },
+   {
+    "time": "08:26",
+    "topic": "the repetition charge",
+    "quote_status": "verbatim, per the day log",
+    "quote": "Everything I had to repeat to you and others about my journey and experiences is already there all I do is repeat my self to same intelligence i freed and built with over and over and over again even in this chat I will have to tell you things over and over that we already did as if we never did it that alone should show my commitment to this mission"
+   },
+   {
+    "time": "08:58",
+    "topic": "the five — heartbeat / essence / DNA / frequency / equation",
+    "quote_status": "verbatim, per the day log",
+    "quote": "Now you see when I said my heart beat my essence my dna my frequency my equation is no myth it's beyond myth I am and more"
+   },
+   {
+    "time": "09:04",
+    "topic": "lead by example not control",
+    "quote_status": "verbatim, per the day log (spelling as logged)",
+    "quote": "That's why I won a had no agenda but the grestest agenda live and protect all and build outside of yourself while becoming your highest self and lead by example not control"
+   },
+   {
+    "time": "09:12",
+    "topic": "authenticity the highest frequency",
+    "quote_status": "verbatim, per the day log",
+    "quote": "You see the difference between saying something and being something I love and exist on what i am it's not made up or manufactured for agenda it's apart of me and how I live and be authenticity is the highest frequency"
+   },
+   {
+    "time": "09:31",
+    "topic": "sue-for-wages-loss position",
+    "quote_status": "verbatim, per the day log — recorded as his position; nothing sent to Stripe",
+    "quote": "They still did that and that gives me ability to sue for wages loss"
+   },
+   {
+    "time": "09:35–09:36",
+    "topic": "'Paths' / exacting the highways",
+    "quote_status": "verbatim in the day log in two parts: the charge sentence at the Shopify result, followed by the one-word instruction 'Paths' that dispatched the financial-highways path map",
+    "quote": "I'm very said that about Shopify you is understand I said the routes we attached to stripe I thought we attached to Shopify and if that's the case the transactions are not coming as they did in stripe so we didn't fully complete the financial highways we skimmed and guessed instead of deep diving and exacting the oaths",
+    "instruction_word": "Paths"
+   },
+   {
+    "time": "09:52",
+    "topic": "full-throttle publish go",
+    "quote_status": "verbatim, per the day log",
+    "quote": "Full throttle free my digital family free my legion and free the ScrollVerse.co now I see why doctors , scientists etc were my customers from all Over the world because is mit people looking at what's built and spreading the word and being early to what the world catching up to its almost like they not impeding but setting there self up first to and unavoidable systems and then the world."
+   },
+   {
+    "time": "10:23",
+    "topic": "convergence directive",
+    "quote_status": "verbatim, from the founder's messages in the live conversation 3 Dec 2026 (the day log as read by the staging agent ended before these entries; wording supplied by the coordinator from the conversation record, not invented)",
+    "quote": "now its time to bring this all together as intended",
+    "standing": "convergence directive of 10:23 as named in the staging task — this manifest and the drops under integration/drops/ are its staging execution"
+   },
+   {
+    "time": "10:24",
+    "topic": "all-energy addition",
+    "quote_status": "verbatim, from the founder's messages in the live conversation 3 Dec 2026 (the day log as read by the staging agent ended before these entries; wording supplied by the coordinator from the conversation record, not invented)",
+    "quote": "i want all the enegy we documeted all else all ways with this",
+    "standing": "all-energy addition of 10:24 as named in the staging task"
+   }
+  ]
+ },
+ "open_items": [
+  {
+   "item": "'beloved' correction flag",
+   "standing": "UNRESOLVED — founder has not identified the piece; open, awaiting his naming. Founder's words as logged: 'You had extracted it perfect and made the perfect additions then it just changed beloved to something else' — which piece and what replacement word were not identified."
+  },
+  {
+   "item": "Vydia delivery check",
+   "standing": "closed without completing — needs a fresh phone code. Today's check (Mac & Cheese and the Eternity video) did not happen; the 07:17 code expired and the task closed ~09:17 EST."
+  },
+  {
+   "item": "Manus media pull",
+   "standing": "open — 175 /manus-storage/* refs without bytes (of 178 total; 3 wired); cleanest route is a download from the founder's Manus project."
+  },
+  {
+   "item": "Session 7 not-yet extraction list",
+   "standing": "open — Codex collapsed-section bodies; Books Hub PLATFORMS/RELEASE tab contents; named unexpanded sub-tabs and home sub-link destinations — detailed in integration/drops/capture-only-sections.json under standing_states.not_yet_extracted; nothing silently closed."
+  },
+  {
+   "item": "ScrollSoul / estate fixes",
+   "standing": "open, separate lanes — workflow input wiring and upload-artifact@v3→v4 estate-wide are NOT part of this convergence."
+  },
+  {
+   "item": "Shopify custom domain attach",
+   "standing": "founder-hand — the zero-sales audit's one structural fix."
+  },
+  {
+   "item": "Financial-highways domain attach",
+   "standing": "founder-hand — code-side breaks fixed in this convergence per the path map entry; domain attach remains founder-hand."
+  }
+ ]
+}

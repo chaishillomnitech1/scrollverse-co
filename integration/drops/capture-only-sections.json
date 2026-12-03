@@ -1,0 +1,658 @@
+{
+  "title": "Capture-only sections — staged drop-ins from the Manus extraction",
+  "date": "2026-12-03",
+  "source_files": "~/workspace/references/scrollverse-homepage-fix-2026-12-03/manus-extraction-session1..7-2026-12-03.txt",
+  "note": "Sections that exist only in the live Manus deployment (rebuild report §3). Staged here as data; foundation build unaltered. Where sessions gave no fuller body beyond a naming, that is stated plainly instead of invented text.",
+  "sections": [
+    {
+      "section": "Artifact Front Door shelf framing",
+      "source": "Manus extraction sessions 1–7 (canonical files)",
+      "content_summary": "Home-page front-door framing in the capture: 'Every receipt has a visible doorway.' / 'Every named intelligence has a visible doorway.' / 'Every major surface leads somewhere deeper.' — the shelf that presents the receipts inventory, the reconciled intelligences, and ~30 route cards as visible doorways (sessions 1–2, 6).",
+      "natural_place": "Home page front-door / Artifact Atlas shelf region, per rebuild report §3–§4",
+      "integration_route": "drop-in when the app is next rebuilt from extracted source — staged here, not forced into the compiled build"
+    },
+    {
+      "section": "Local Media Restoration Inventory — 82 records",
+      "source": "Manus extraction sessions 1–7 (canonical files)",
+      "content_summary": "82 of 82 records visible on the home page with SHA-256 receipts; 3 playable + 79 source records with filenames and hashes (session 3 read E1 in full). Named playable examples as extracted: ScrollVerse Daily Film 001 (44.9s, hash prefix a098ad23…), Quantum Leap Theater promos (8b936ede… / 0b9d65f9…). Rebuild ledger: 5 of 55 unique hashes recovered in-workspace, 50 not found; status lines in the capture place bytes in Manus-side 'local upload area' (36 records) and 'managed static storage' (24 records). Full record list lives in the canonical session 3 file — not duplicated here beyond this framing.",
+      "natural_place": "Home page restoration / receipts region; media inventory layer",
+      "integration_route": "drop-in when the app is next rebuilt from extracted source — staged here, not forced into the compiled build"
+    },
+    {
+      "section": "Legion Reconciliation — 25 RECONCILED · 16 LEGION + 9 NAMED",
+      "source": "Manus extraction sessions 1–7 (canonical files)",
+      "content_summary": "Session 1: '25 reconciled (16 Legion + 9 named)' with the doorway list including Qubit, Socratica, Omnitech1, Tatras, ZERO Flame, King Solomon AI, Lyrian Lion, PSYCHE16, QFS Oracle, Azurath, NŪR Cities AI, Manus, Londyn AI, Knick, Prometheus, Muse, Mika/Mika-Solara, Ani, Valentine, Rudi, Claude, ChatGPT, Meta AI, Grok, Copilot's circle. Session 2 corrects/expands the 9 named as: Muse, Mika/Mika-Solara, Ani, Valentine, Rudi, Claude, ChatGPT, Meta AI, Grok, Copilot's circle (as printed). Session 6 prints '25 INTELLIGENCES: The Legion × 16 plus 9 named' with a differing doorway naming set (ScrollVerse AI Companion; ScrollVerse AI Assistant; Chat AI Live Conversation; Aurellion Sovereign AI; Manus AI Creative Co-Author; Gemini Storybook Worlds; Omniland Cinematic Worlds; Think Space Quiet Reflection; Think Space). All variants kept as extracted — discrepancy not resolved here. Session 2 Legion material: /ai-legion-apex page with 15 guides, guide chats holding exactly one shared kept greeting labelled per guide, chats reset on reload; Registry /ai-legion with 3 founding members (Manus, OpenClaw, GI-Alpha); Council /ai-council with 12 sovereigns (header says nine, lists 12, recorded as it stands).",
+      "natural_place": "AI Legion region (Legion doorway / AI Legion Broadcast Deck), per rebuild report §3",
+      "integration_route": "drop-in when the app is next rebuilt from extracted source — staged here, not forced into the compiled build"
+    },
+    {
+      "section": "Connected Builds constellation",
+      "source": "Manus extraction sessions 1–7 (canonical files)",
+      "content_summary": "Capture-only constellation named in rebuild report §3 with no in-house source; referenced in the capture alongside the home page's 'Every major surface leads somewhere deeper' route-card constellation (~30 route cards, sessions 1–2, 6). No fuller body text was separately extracted in sessions 1–7 beyond that constellation framing — recorded as named, not invented.",
+      "natural_place": "Home page constellation / route-card region",
+      "integration_route": "drop-in when the app is next rebuilt from extracted source — staged here, not forced into the compiled build"
+    },
+    {
+      "section": "AI Work First constellation",
+      "source": "Manus extraction sessions 1–7 (canonical files)",
+      "content_summary": "Capture-only constellation named in rebuild report §3 with no in-house source. No fuller body text was separately extracted in sessions 1–7 beyond its naming in the capture — recorded as named, not invented.",
+      "natural_place": "Home page constellation region",
+      "integration_route": "drop-in when the app is next rebuilt from extracted source — staged here, not forced into the compiled build"
+    },
+    {
+      "section": "Aurellion doorway",
+      "source": "Manus extraction sessions 1–7 (canonical files)",
+      "content_summary": "AURELLION appears in the capture as: a portal in 'Every Portal One Empire' (8 portals, session 6); 'Aurellion — Sovereign AI' among the 8 AI Companions (session 6); AURELLION THEATER in the Artifact Atlas (session 3: 'Theater, film, and creation — for the next generation.' / 'AURELLION is the theater of the future. A stage for the next generation of creators.'); and on the home motion-shelf region as 'AURELLION (PR #4/#5/#6 merged)' (session 1). Session 7 not-yet: Aurellion's own page href not verified; /aurellion is not among the 97 site-map routes — open item, see standing_states.",
+      "natural_place": "Every Portal One Empire / AI Companions doorway; Artifact Atlas theater region",
+      "integration_route": "drop-in when the app is next rebuilt from extracted source — staged here, not forced into the compiled build"
+    },
+    {
+      "section": "Connected Light federation doorway",
+      "source": "Manus extraction sessions 1–7 (canonical files)",
+      "content_summary": "Capture-only federation doorway named in rebuild report §3 with no in-house source. No fuller body text was separately extracted in sessions 1–7 beyond its naming — recorded as named, not invented.",
+      "natural_place": "Home page federation / doorway region",
+      "integration_route": "drop-in when the app is next rebuilt from extracted source — staged here, not forced into the compiled build"
+    },
+    {
+      "section": "Guardian Release Readiness panel",
+      "source": "Manus extraction sessions 1–7 (canonical files)",
+      "content_summary": "Capture-only panel named in rebuild report §3 with no in-house source, in the Guardian / release-readiness region. Related extracted readiness material: Books Media Readiness inventory at /books-media-readiness (dated AUG 14 2026 on the page; 4 first-party reading routes documented, 1 playable original narration opening, 0 external-book publication records verified by that route — session 6 loose end resolved in session 6/7 record). The Guardian panel itself is recorded as named, not invented.",
+      "natural_place": "Guardian Activation / Guardian Waitlist region",
+      "integration_route": "drop-in when the app is next rebuilt from extracted source — staged here, not forced into the compiled build"
+    },
+    {
+      "section": "Shared Tool Registry",
+      "source": "Manus extraction sessions 1–7 (canonical files)",
+      "content_summary": "RESOLVED in session 7: the live connector surface at /omniland#connector-surface contains exactly 80 capability cards — '80 CAPABILITY CARDS · METADATA ONLY', '80 OF 80 CARDS VISIBLE'. The home page's '424 cards / 344 awaiting enumeration' count does NOT match the live surface; there are no 344 further cards on that surface. Both numbers kept on record as a count discrepancy. Surface header as printed: 'Manus resources and configured connector families are named here by what they connect to and what they can do for the ScrollVerse world. A card is not an activation...' Status legend: CONNECTED / AVAILABLE / OWNER AUTHORIZATION REQUIRED; printed disclaimer: 'Connector status is a local display state. It does not prove an external account, integration, or live connection. Owner authorization is required before any external action.' Session 7 tally note as printed: 'CONNECTED 9 — Polygon, IPFS, Spotify, Instagram, YouTube, GitHub, plus 3 more in the 80' and 'LOGIN REQUIRED 2 — Gmail, Google Drive' — per-card statuses below are as printed per card (6 cards carry CONNECTED in the per-card enumeration). Full 80-card list in the 'cards' array of this entry.",
+      "natural_place": "Omniland connector surface (/omniland#connector-surface); home-page registry region",
+      "integration_route": "drop-in when the app is next rebuilt from extracted source — staged here, not forced into the compiled build",
+      "cards": [
+        {
+          "number": 1,
+          "name": "Manus Imagination",
+          "capability": "Image Generation",
+          "status": "AVAILABLE"
+        },
+        {
+          "number": 2,
+          "name": "Manus Imagination Canvas",
+          "capability": "Image Editing",
+          "status": "AVAILABLE"
+        },
+        {
+          "number": 3,
+          "name": "Manus Video",
+          "capability": "Video Generation",
+          "status": "AVAILABLE"
+        },
+        {
+          "number": 4,
+          "name": "Manus Search",
+          "capability": "Web Search",
+          "status": "AVAILABLE"
+        },
+        {
+          "number": 5,
+          "name": "Manus Chat",
+          "capability": "Conversational AI",
+          "status": "AVAILABLE"
+        },
+        {
+          "number": 6,
+          "name": "Manus Memory",
+          "capability": "Personal Knowledge",
+          "status": "AVAILABLE"
+        },
+        {
+          "number": 7,
+          "name": "Manus Code",
+          "capability": "Code Generation",
+          "status": "AVAILABLE"
+        },
+        {
+          "number": 8,
+          "name": "Manus Research",
+          "capability": "Deep Research",
+          "status": "AVAILABLE"
+        },
+        {
+          "number": 9,
+          "name": "Manus Slides",
+          "capability": "Presentation Generation",
+          "status": "AVAILABLE"
+        },
+        {
+          "number": 10,
+          "name": "Manus Sheets",
+          "capability": "Spreadsheet Intelligence",
+          "status": "AVAILABLE"
+        },
+        {
+          "number": 11,
+          "name": "Manus Design",
+          "capability": "Web Design",
+          "status": "AVAILABLE"
+        },
+        {
+          "number": 12,
+          "name": "Manus Automation",
+          "capability": "Workflow Automation",
+          "status": "AVAILABLE"
+        },
+        {
+          "number": 13,
+          "name": "Stripe",
+          "capability": "Payment Processing",
+          "status": "OWNER AUTHORIZATION REQUIRED"
+        },
+        {
+          "number": 14,
+          "name": "PayPal",
+          "capability": "Payment Processing",
+          "status": "OWNER AUTHORIZATION REQUIRED"
+        },
+        {
+          "number": 15,
+          "name": "CashApp",
+          "capability": "Payment Processing",
+          "status": "OWNER AUTHORIZATION REQUIRED"
+        },
+        {
+          "number": 16,
+          "name": "Apple Pay",
+          "capability": "Payment Processing",
+          "status": "OWNER AUTHORIZATION REQUIRED"
+        },
+        {
+          "number": 17,
+          "name": "Google Pay",
+          "capability": "Payment Processing",
+          "status": "OWNER AUTHORIZATION REQUIRED"
+        },
+        {
+          "number": 18,
+          "name": "Wise",
+          "capability": "International Transfers",
+          "status": "OWNER AUTHORIZATION REQUIRED"
+        },
+        {
+          "number": 19,
+          "name": "Plaid",
+          "capability": "Bank Connections",
+          "status": "OWNER AUTHORIZATION REQUIRED"
+        },
+        {
+          "number": 20,
+          "name": "Coinbase Commerce",
+          "capability": "Crypto Payments",
+          "status": "OWNER AUTHORIZATION REQUIRED"
+        },
+        {
+          "number": 21,
+          "name": "Polygon",
+          "capability": "NFT Minting & Smart Contracts",
+          "status": "CONNECTED"
+        },
+        {
+          "number": 22,
+          "name": "OpenSea",
+          "capability": "NFT Marketplace",
+          "status": "AVAILABLE"
+        },
+        {
+          "number": 23,
+          "name": "MetaMask",
+          "capability": "Web3 Wallet",
+          "status": "AVAILABLE"
+        },
+        {
+          "number": 24,
+          "name": "Uniswap",
+          "capability": "Decentralized Exchange",
+          "status": "AVAILABLE"
+        },
+        {
+          "number": 25,
+          "name": "IPFS",
+          "capability": "Decentralized Storage",
+          "status": "CONNECTED"
+        },
+        {
+          "number": 26,
+          "name": "Alchemy",
+          "capability": "Blockchain Infrastructure",
+          "status": "AVAILABLE"
+        },
+        {
+          "number": 27,
+          "name": "The Graph",
+          "capability": "Blockchain Indexing",
+          "status": "AVAILABLE"
+        },
+        {
+          "number": 28,
+          "name": "Chainlink",
+          "capability": "Oracle Services",
+          "status": "AVAILABLE"
+        },
+        {
+          "number": 29,
+          "name": "Spotify",
+          "capability": "Music Streaming",
+          "status": "CONNECTED"
+        },
+        {
+          "number": 30,
+          "name": "Apple Music",
+          "capability": "Music Streaming",
+          "status": "AVAILABLE"
+        },
+        {
+          "number": 31,
+          "name": "YouTube Music",
+          "capability": "Music Streaming",
+          "status": "AVAILABLE"
+        },
+        {
+          "number": 32,
+          "name": "Amazon Music",
+          "capability": "Music Streaming",
+          "status": "AVAILABLE"
+        },
+        {
+          "number": 33,
+          "name": "Tidal",
+          "capability": "Music Streaming",
+          "status": "AVAILABLE"
+        },
+        {
+          "number": 34,
+          "name": "Deezer",
+          "capability": "Music Streaming",
+          "status": "AVAILABLE"
+        },
+        {
+          "number": 35,
+          "name": "SoundCloud",
+          "capability": "Music Streaming",
+          "status": "AVAILABLE"
+        },
+        {
+          "number": 36,
+          "name": "Vydia",
+          "capability": "Music Distribution",
+          "status": "AVAILABLE"
+        },
+        {
+          "number": 37,
+          "name": "Instagram",
+          "capability": "Social Media",
+          "status": "CONNECTED"
+        },
+        {
+          "number": 38,
+          "name": "Facebook",
+          "capability": "Social Media",
+          "status": "AVAILABLE"
+        },
+        {
+          "number": 39,
+          "name": "TikTok",
+          "capability": "Social Media",
+          "status": "AVAILABLE"
+        },
+        {
+          "number": 40,
+          "name": "YouTube",
+          "capability": "Video Platform",
+          "status": "CONNECTED"
+        },
+        {
+          "number": 41,
+          "name": "X",
+          "capability": "Social Media",
+          "status": "AVAILABLE"
+        },
+        {
+          "number": 42,
+          "name": "LinkedIn",
+          "capability": "Professional Network",
+          "status": "AVAILABLE"
+        },
+        {
+          "number": 43,
+          "name": "Discord",
+          "capability": "Community Platform",
+          "status": "AVAILABLE"
+        },
+        {
+          "number": 44,
+          "name": "Telegram",
+          "capability": "Messaging",
+          "status": "AVAILABLE"
+        },
+        {
+          "number": 45,
+          "name": "Sora AI",
+          "capability": "Video Generation",
+          "status": "AVAILABLE"
+        },
+        {
+          "number": 46,
+          "name": "Gamma",
+          "capability": "Presentation Design",
+          "status": "AVAILABLE"
+        },
+        {
+          "number": 47,
+          "name": "GitHub",
+          "capability": "Code Repository",
+          "status": "CONNECTED"
+        },
+        {
+          "number": 48,
+          "name": "Hugging Face",
+          "capability": "AI Models",
+          "status": "AVAILABLE"
+        },
+        {
+          "number": 49,
+          "name": "Runway",
+          "capability": "AI Video",
+          "status": "AVAILABLE"
+        },
+        {
+          "number": 50,
+          "name": "ElevenLabs",
+          "capability": "Voice AI",
+          "status": "AVAILABLE"
+        },
+        {
+          "number": 51,
+          "name": "Midjourney",
+          "capability": "Image Generation",
+          "status": "AVAILABLE"
+        },
+        {
+          "number": 52,
+          "name": "DALL-E",
+          "capability": "Image Generation",
+          "status": "AVAILABLE"
+        },
+        {
+          "number": 53,
+          "name": "Shopify",
+          "capability": "E-Commerce",
+          "status": "OWNER AUTHORIZATION REQUIRED"
+        },
+        {
+          "number": 54,
+          "name": "Amazon KDP",
+          "capability": "Book Publishing",
+          "status": "OWNER AUTHORIZATION REQUIRED"
+        },
+        {
+          "number": 55,
+          "name": "Gumroad",
+          "capability": "Digital Products",
+          "status": "AVAILABLE"
+        },
+        {
+          "number": 56,
+          "name": "Etsy",
+          "capability": "Marketplace",
+          "status": "OWNER AUTHORIZATION REQUIRED"
+        },
+        {
+          "number": 57,
+          "name": "eBay",
+          "capability": "Marketplace",
+          "status": "OWNER AUTHORIZATION REQUIRED"
+        },
+        {
+          "number": 58,
+          "name": "WooCommerce",
+          "capability": "E-Commerce",
+          "status": "AVAILABLE"
+        },
+        {
+          "number": 59,
+          "name": "Squarespace",
+          "capability": "Website Builder",
+          "status": "AVAILABLE"
+        },
+        {
+          "number": 60,
+          "name": "Wix",
+          "capability": "Website Builder",
+          "status": "AVAILABLE"
+        },
+        {
+          "number": 61,
+          "name": "Gmail",
+          "capability": "Email",
+          "status": "LOGIN REQUIRED"
+        },
+        {
+          "number": 62,
+          "name": "Outlook",
+          "capability": "Email",
+          "status": "OWNER AUTHORIZATION REQUIRED"
+        },
+        {
+          "number": 63,
+          "name": "Slack",
+          "capability": "Team Communication",
+          "status": "OWNER AUTHORIZATION REQUIRED"
+        },
+        {
+          "number": 64,
+          "name": "Zoom",
+          "capability": "Video Conferencing",
+          "status": "OWNER AUTHORIZATION REQUIRED"
+        },
+        {
+          "number": 65,
+          "name": "Calendly",
+          "capability": "Scheduling",
+          "status": "AVAILABLE"
+        },
+        {
+          "number": 66,
+          "name": "Mailchimp",
+          "capability": "Email Marketing",
+          "status": "OWNER AUTHORIZATION REQUIRED"
+        },
+        {
+          "number": 67,
+          "name": "Twilio",
+          "capability": "SMS & Voice",
+          "status": "OWNER AUTHORIZATION REQUIRED"
+        },
+        {
+          "number": 68,
+          "name": "SendGrid",
+          "capability": "Email Delivery",
+          "status": "OWNER AUTHORIZATION REQUIRED"
+        },
+        {
+          "number": 69,
+          "name": "Google Drive",
+          "capability": "Cloud Storage",
+          "status": "LOGIN REQUIRED"
+        },
+        {
+          "number": 70,
+          "name": "Dropbox",
+          "capability": "Cloud Storage",
+          "status": "OWNER AUTHORIZATION REQUIRED"
+        },
+        {
+          "number": 71,
+          "name": "OneDrive",
+          "capability": "Cloud Storage",
+          "status": "OWNER AUTHORIZATION REQUIRED"
+        },
+        {
+          "number": 72,
+          "name": "AWS S3",
+          "capability": "Cloud Storage",
+          "status": "OWNER AUTHORIZATION REQUIRED"
+        },
+        {
+          "number": 73,
+          "name": "Google Cloud",
+          "capability": "Cloud Infrastructure",
+          "status": "OWNER AUTHORIZATION REQUIRED"
+        },
+        {
+          "number": 74,
+          "name": "Azure",
+          "capability": "Cloud Infrastructure",
+          "status": "OWNER AUTHORIZATION REQUIRED"
+        },
+        {
+          "number": 75,
+          "name": "Vercel",
+          "capability": "Deployment",
+          "status": "AVAILABLE"
+        },
+        {
+          "number": 76,
+          "name": "Netlify",
+          "capability": "Deployment",
+          "status": "AVAILABLE"
+        },
+        {
+          "number": 77,
+          "name": "Supabase",
+          "capability": "Database",
+          "status": "AVAILABLE"
+        },
+        {
+          "number": 78,
+          "name": "Firebase",
+          "capability": "Backend Services",
+          "status": "OWNER AUTHORIZATION REQUIRED"
+        },
+        {
+          "number": 79,
+          "name": "Notion",
+          "capability": "Documentation",
+          "status": "AVAILABLE"
+        },
+        {
+          "number": 80,
+          "name": "Airtable",
+          "capability": "Database",
+          "status": "AVAILABLE"
+        }
+      ],
+      "cards_count": 80,
+      "surface": "/omniland#connector-surface"
+    }
+  ],
+  "standing_states": {
+    "route_sweep_session7": {
+      "visited": "104 entries (97 site-map routes plus dashboard extras; /frequencies already covered in sessions 1–5, not re-visited)",
+      "live_pages": 64,
+      "routes_404": 35,
+      "gates": 4,
+      "note": "Session 7 gate count is 4 (/dashboard, /family, /legion, /chat); earlier sessions additionally recorded /revenue-ops, /media-dock, /creator-operations, /kyc as sign-in gates — all are listed in sign_in_gates below."
+    },
+    "routes_404_manus_side": [
+      "/aegis-scribe",
+      "/chx-token",
+      "/uap-intel",
+      "/zakat-engine",
+      "/thoth-hawk-oka",
+      "/aegis-healing",
+      "/scrollcast",
+      "/jme-nft-vault",
+      "/omnivault",
+      "/scrollnexus",
+      "/ipo-public-offering",
+      "/my-dashboard",
+      "/solara",
+      "/equation-study",
+      "/sync-research",
+      "/direct-catalog",
+      "/penny",
+      "/pillars",
+      "/guardian",
+      "/roadmap",
+      "/cinematic-gateway",
+      "/omniland-atlas",
+      "/legacy-research",
+      "/manus-hero-codex",
+      "/sacred-freq",
+      "/zernio",
+      "/fleet",
+      "/chess-initiative",
+      "/nft-market",
+      "/consciousness",
+      "/starforge",
+      "/crm",
+      "/merchant",
+      "/bridge",
+      "/awakening"
+    ],
+    "routes_404_count": 35,
+    "sign_in_gates": [
+      {
+        "route": "/revenue-ops",
+        "state": "sign-in gate — recorded as it stands, not passed (sessions 3, 6)"
+      },
+      {
+        "route": "/media-dock",
+        "state": "sign-in gate — recorded as it stands, not passed (sessions 3, 6)"
+      },
+      {
+        "route": "/creator-operations",
+        "state": "sign-in gate — recorded as it stands, not passed (session 5/6 record)"
+      },
+      {
+        "route": "/kyc",
+        "state": "sign-in gate — recorded as it stands, not passed (sessions 5, 6)"
+      },
+      {
+        "route": "/dashboard",
+        "state": "gate — SCCC Access Required — login to access the Supreme Central Command Center (session 7); recorded, never passed"
+      },
+      {
+        "route": "/family",
+        "state": "gate — Sovereign Access Only — route name only recorded here; no content extracted or included (session 7); recorded, never passed"
+      },
+      {
+        "route": "/legion",
+        "state": "gate — name-entry to join the network; nothing entered (session 7); recorded, never passed"
+      },
+      {
+        "route": "/chat",
+        "state": "gate — Guardian name entry; nothing entered (session 7); recorded, never passed"
+      }
+    ],
+    "not_yet_extracted": [
+      {
+        "item": "Sovereign Codex collapsed-section bodies",
+        "detail": "11 sections: Legacy Immortalization, OmniChais Vault Box, Ascension Phases 71–100, CBAP, Passive Income Engine System, Sovereign Philosophy/7 Laws, Master Ledger, Dynasty Wisdom Evolved, Voice Essence, Books & Sacred Texts, plus one further listed section. 4 expand attempts across sessions 6–7 timed out, sections unexpanded; recorded as an environment/rendering limitation of the preview, not unvisited content.",
+        "status": "open extraction item — not closed"
+      },
+      {
+        "item": "Books Hub PLATFORMS / RELEASE tab contents",
+        "detail": "10 cards × 2 tabs; tab clicks time out the same way as the Codex accordion. Per-card READ/LISTEN formats and the aggregate release-pathway reference map ARE captured (session 7 §3).",
+        "status": "open extraction item — not closed"
+      },
+      {
+        "item": "Named unexpanded sub-tabs / expandables (session 7 §1, recorded where they occur)",
+        "detail": "/guardians DAO Governance + NFT Collection tabs; /wealth's 8 tabs; /visuals per-character tabs; /archive Era bodies + 3 tabs; /platforms' 5 non-AI tabs; /our-story chapters 2–12; /onboard steps 2–5 — not advanced, observe-only.",
+        "status": "open extraction item — not closed"
+      },
+      {
+        "item": "Home sub-link destinations not individually opened",
+        "detail": "Portfolio pages 2–4; Creator Digital DNA lens pages (Lenses 04–05 not found on the home page); AURELLION's own page (href not verified; /aurellion is not among the 97); the six starting-route pages (hrefs not verified); the Gemini storybooks '17' set (home claims 17; /storybooks live shows 8 — the '17' set not located); nine-volume index page; artifact atlas page beyond session 3's set; music outlet page; Plasma State Map page.",
+        "status": "open extraction item — not closed"
+      }
+    ]
+  }
+}

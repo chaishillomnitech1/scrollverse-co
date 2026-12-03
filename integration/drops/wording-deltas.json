@@ -1,0 +1,61 @@
+{
+  "title": "Edited-wording deltas — capture vs staged (Nov-19) source",
+  "date": "2026-12-03",
+  "source_report": "~/workspace/your_files/scrollverse-homepage-rebuild-staged-2026-12-03.md §3",
+  "entries": [
+    {
+      "surface": "Top nav — expanded link bar",
+      "staged_build_says": "Nov-19 source top nav as built in the staged foundation (with $LONDC ticker and Seerah/Fashion dropdowns per the excavation record).",
+      "capture_says": "Capture shows an expanded link bar in the founder's photos (rebuild report §3: 'top nav (expanded link bar in the founder's photos)').",
+      "status": "staged — applies on next rebuild from extracted source; foundation build unaltered in this convergence"
+    },
+    {
+      "surface": "Sovereign YouTube Channels — 17",
+      "staged_build_says": "Staged source section present; channel count/wording as in the Nov-19 source.",
+      "capture_says": "Capture lists 17 channels (rebuild report §3: 'Sovereign YouTube Channels (17 channels listed)').",
+      "status": "staged — applies on next rebuild from extracted source; foundation build unaltered in this convergence"
+    },
+    {
+      "surface": "Creator Motion Shelf — fuller receipt text",
+      "staged_build_says": "Staged source Creator Motion Shelf wording as in the Nov-19 source.",
+      "capture_says": "Capture carries fuller receipt text for the Creator Motion Shelf (rebuild report §3).",
+      "status": "staged — applies on next rebuild from extracted source; foundation build unaltered in this convergence"
+    },
+    {
+      "surface": "6 Pillars — payment/readiness language",
+      "staged_build_says": "Source wording is portal-infrastructure language (rebuild report §3).",
+      "capture_says": "Capture rewords the 6 Pillars into payment/readiness language, e.g. 'Payment Release Readiness', 'Webhook Release Preparation' (rebuild report §3).",
+      "status": "staged — applies on next rebuild from extracted source; foundation build unaltered in this convergence"
+    },
+    {
+      "surface": "Core Features — seven cards",
+      "staged_build_says": "Source intro 'Six sovereign technologies' with six cards as in the Nov-19 source.",
+      "capture_says": "Capture lists seven cards under the same 'Six sovereign technologies' intro, adding Chess Initiative + VibeCanvas Frequency Forge (rebuild report §3).",
+      "status": "staged — applies on next rebuild from extracted source; foundation build unaltered in this convergence"
+    },
+    {
+      "surface": "$LONDC → CHX — CEO-decision note",
+      "staged_build_says": "19 Nov source predates the decision; $LONDC presented as its own token in the source.",
+      "capture_says": "Capture carries the post-21-Nov CEO-decision note folding $LONDC into CHX — one token: CHX, 144,000,000, Polygon — in both the Core Features and Token sections (rebuild report §3).",
+      "status": "staged — applies on next rebuild from extracted source; foundation build unaltered in this convergence"
+    },
+    {
+      "surface": "Music DSP headline",
+      "staged_build_says": "Staged source Music DSP headline as in the Nov-19 source.",
+      "capture_says": "Capture headline: 'Listening IS Investing' (rebuild report §3).",
+      "status": "staged — applies on next rebuild from extracted source; foundation build unaltered in this convergence"
+    },
+    {
+      "surface": "Omniverse Archive — 14 numbered routes with states",
+      "staged_build_says": "Staged source Omniverse Archive section as in the Nov-19 source.",
+      "capture_says": "Capture lists 14 numbered routes with states (rebuild report §3; session 6 also records 'Omniverse Archive's 14 sub-pages' on the home page).",
+      "status": "staged — applies on next rebuild from extracted source; foundation build unaltered in this convergence"
+    },
+    {
+      "surface": "Penny For Your Thoughts — cover credit",
+      "staged_build_says": "Staged source Penny For Your Thoughts entry as in the Nov-19 source.",
+      "capture_says": "Capture cover credit 'Produced By J Do$A', duration 3:29 (rebuild report §3).",
+      "status": "staged — applies on next rebuild from extracted source; foundation build unaltered in this convergence"
+    }
+  ]
+}

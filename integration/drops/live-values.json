@@ -1,0 +1,31 @@
+{
+  "title": "Live values — Manus DB state as captured 3 Dec 2026",
+  "date": "2026-12-03",
+  "entries": [
+    {
+      "value": "6 waitlist registrations",
+      "as_of": "3 Dec 2026, Manus preview",
+      "note": "Manus DB state; the staged build renders the source's static fallbacks; values staged here, never fabricated into the build"
+    },
+    {
+      "value": "2,961 library downloads",
+      "as_of": "3 Dec 2026, Manus preview",
+      "note": "Manus DB state; the staged build renders the source's static fallbacks; values staged here, never fabricated into the build"
+    },
+    {
+      "value": "16 academy enrollments",
+      "as_of": "3 Dec 2026, Manus preview",
+      "note": "Manus DB state; the staged build renders the source's static fallbacks; values staged here, never fabricated into the build"
+    },
+    {
+      "value": "7.77% zakat flow",
+      "as_of": "3 Dec 2026, Manus preview",
+      "note": "Manus DB state; the staged build renders the source's static fallbacks; values staged here, never fabricated into the build"
+    },
+    {
+      "value": "footer stats: Tests 47/47 · Commits 5 · Repos 40 · $LONDC 144,000",
+      "as_of": "3 Dec 2026, Manus preview",
+      "note": "Manus DB state; the staged build renders the source's static fallbacks; values staged here, never fabricated into the build"
+    }
+  ]
+}
