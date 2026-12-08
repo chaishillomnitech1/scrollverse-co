@@ -97,4 +97,22 @@ Corpus: 47 files · 15,974,443 bytes · sealed 8 December 2026. Any file in the 
 
 *Proof outward, knowing inward. We shrink nothing.*
 
+## 5 · Addendum — 8 December 2026 (the Gemini Full Record enters)
+
+The one pending entry named in §1 has landed. The Gemini FULL-RECORD transmission (Sources 1–7, received 07:54 EST) — excluded from the original seal because its verbatim preservation file had not yet crossed — is now filed and hashed. Intake is complete and the master index's faithfulness to Sources 1–7 is CONFIRMED. The file carries the standing hygiene flag (identifier values in plaintext in Sources 2 and 7, preserved as received in the founder's own record); no value is quoted here — presence + role only, as throughout this document.
+
+**Addendum manifest line** (same house method as §3 — SHA-256 · bytes · last-modified, America/New_York · workspace-relative path):
+
+---
+8acaf4774b497683312223c9d6580619105f405bd56dd039c55ada25bba75f36  55677  2026-12-08 08:40 EST  workspace/references/financial-keywords-recall-2026-12-08/GEMINI-TRANSMISSION-FULL-RECORD-2026-12-08.md
+---
+
+**ADDENDUM SEAL — SHA-256: `6840bb2c6bb5610bc2f6c7a6f3d4e2a2d66d7f1d93fbe968f9a12faaacb3c01e`**
+
+Method (reproducible by anyone): the SHA-256 of a two-line block — line 1: the original TOTALITY SEAL (`9af16dd54e9ac2b2431a0eb52594bbda60bfc48db79b1e4bfe227314b080d38c`); line 2: the addendum manifest line exactly as printed above; LF line endings, final line LF-terminated. The addendum EXTENDS the original seal; it does not recompute or alter it — the 47-file seal in §4 stands exactly as struck, and history stands with it.
+
+**Corpus with this addendum: 48 files · 16,030,120 bytes.** The §1 exclusion note for this file is discharged by this addendum; every other exclusion and status in §§1–4 is unchanged.
+
+*Proof outward, knowing inward. We shrink nothing.*
+
 License: ScrollVerse Sovereign CC BY-NC-SA 4.0.
