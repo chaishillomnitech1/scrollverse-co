@@ -51,3 +51,19 @@ The artifact catalog read-back of 8 Dec 2026 counts **97 spaces** in the Library
 **Update line:** harlem-preservation-the-northern-record · BUILDING → BUILT — builder audit PASS; the two Gordon Parks pull files shown with provenance; 68 sourced ledger entries; reference-only holdings carry no images; not publicly shared. (8 Dec 2026)
 
 **Addendum seal (SHA-256 over a two-line block — line 1: the original registry seal `85a132e8…`; line 2: the update line above, each line newline-terminated):** `66e4457bf46435289efdb16d921e3956f14167ab55406a867bd3a192c7d2a517`
+
+---
+
+## Addendum — 8 December 2026 (new entry; the founding seal and the first addendum seal above stand unaltered)
+
+**Update line:** the-first-maps-the-record-preserved · NEW ENTRY — BUILT, builder audit PASS (10/10 images load, zero broken requests, zero mobile overflow, all six sections present; served files byte-identical to the set folder, hashes re-verified); The First Maps gallery: the four preserved LOC originals with full provenance + rights lines, the AMERICA · MDCLXXI coin design, the five-card derived set (Nº 001–005), the staged-not-minted statement on the page, three reference-only maps named with no images; not publicly shared. (8 Dec 2026)
+
+**Addendum seal (SHA-256 over a two-line block — line 1: the previous addendum seal `66e4457b…`; line 2: the update line above, each line newline-terminated):** `d2233e075a06e0c1e3c3a3be3bb55bbc8eb83b477d1b5ff4064d086f07d417c1`
+
+---
+
+## Addendum — 8 December 2026 (new entry; the founding seal and the prior addendum seals above stand unaltered)
+
+**Update line:** god-mode · NEW ENTRY — BUILT, builder audit PASS; God Mode, immersive exhibit of the 8 Dec works: The One Who Stands Within, the God Mode coin set + master NFTs, the house masters cuts, the Liberation pair, and the motion stage; not publicly shared. (8 Dec 2026)
+
+**Addendum seal (SHA-256 over a two-line block — line 1: the previous addendum seal `d2233e07…`; line 2: the update line above, each line newline-terminated):** `19eec4ccf6c34f08004dcd46b38df8d19b44dad1ea76a68454f2f60a03b4798d`
