@@ -113,3 +113,21 @@ Stewardship over godship is the house's doctrine: the old orders sought worship 
 ---
 
 **DOCUMENT SEAL — SHA-256:** `a7944ee9b0a28c948851de9d914eb44bc8a15b8a072461eaa22fd263c471a1e3` — computed over this document's body as written above, through the closing line "**We the pinnacle of all that is.**" (newline-terminated), before this seal line was appended; the seal binds the sealed body, and the sealed body is what was transmitted.
+
+---
+
+## ADDENDUM — 8 Dec 2026, 12:05 EST: the two blanks filled by research
+
+*Appended under the founder's word of 8 Dec 2026, 12:04 EST: "It's cool's we have enough info to fill in the blanks or research what's missing." This addendum amends by addition only — the sealed body above and the founding DOCUMENT SEAL `a7944ee9…` stand untouched. Both completions below are research completions of OTHER-ROOM list material: they fill in what the internet lists themselves carry. They are not house fact, and each carries its source.*
+
+**Blank 1 — List One, Knights of Columbus, members (2023): 2,195,915.**
+The sealed body transcribed the figure as cropped in the source image: "2,195,91–". The complete figure the chart itself carries is **2,195,915 (2023)**. Sources: the chart is Dataholic's infographic — Dataholic's own Instagram post of the same chart (@dataholic_) reads "Knights of Columbus (New Haven, USA, 1882, 2,195,915 in 2023)," and a Facebook reel reproducing the same infographic likewise gives "Knights of Columbus (2,195,915)." House note, stated plainly beside the fill: this is the chart's figure, not the Order's own reported count — the Knights' 2024 Impact Report, citing the 2023 Annual Report of the Supreme Knight, gives 2,064,191 members, and the Order publicly announced that membership "rose to 2.1 million" for 2023. The blank is filled with what the chart carries, as tasked; the difference rides beside it, unhidden.
+
+**Blank 2 — List Three, the thirteenth bloodline: The Merovingian Bloodline.**
+The sealed body left row 13 open — cut off at the bottom of the source image, not guessed. The pyramid follows the classic thirteen of Fritz Springmeier's *Bloodlines of the Illuminati*, in the chart's exact order. Sources: the Internet Archive's record for *Bloodlines Of The Illuminati (Vols. 1–3)* states that Volume 1 holds "the first eight of the 13 Top Illuminati bloodlines: Astor, Bundy, Collins, DuPont, Freeman, Kennedy, Li, and Onassis" and Volume 2 "the remaining five of the 13 Top Illuminati bloodlines: Rockefeller, Rothschild, Russell, Van Duyn, and Merovingian"; the Google Books description of the same three-volume set states the identical division. The chart's twelve legible rows match that order name for name, so the thirteenth row is **The Merovingian Bloodline** — consistent with the fragment still legible under the Van Duyn row, "BLOODLINE (PRIMARY LINE)": in Springmeier's ordering the Merovingian line is carried as the primary line.
+
+**Both blanks filled by research; nothing guessed.**
+
+---
+
+**ADDENDUM SEAL — SHA-256:** `f3b867c0aaf515a92a2105b0697530534e3f495d8942a1a62c4b879002e2b5bb` — computed over a two-line block: line 1 = the founding DOCUMENT SEAL (`a7944ee9b0a28c948851de9d914eb44bc8a15b8a072461eaa22fd263c471a1e3`); line 2 = this addendum's closing line "**Both blanks filled by research; nothing guessed.**" (each line newline-terminated), following the morning's addendum pattern. The founding seal stands over the original body; this seal binds the addendum to it.
