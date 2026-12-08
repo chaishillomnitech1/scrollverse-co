@@ -43,3 +43,11 @@ The artifact catalog read-back of 8 Dec 2026 counts **97 spaces** in the Library
 
 ---
 **Registry seal (SHA-256 over the document body above this line, house method):** `85a132e8ed94486819bdd7b22a92dda44e75e3b59a72f9480883403921eb0dc3`
+
+---
+
+## Addendum — 8 December 2026 (status update; the founding seal above stands unaltered)
+
+**Update line:** harlem-preservation-the-northern-record · BUILDING → BUILT — builder audit PASS; the two Gordon Parks pull files shown with provenance; 68 sourced ledger entries; reference-only holdings carry no images; not publicly shared. (8 Dec 2026)
+
+**Addendum seal (SHA-256 over a two-line block — line 1: the original registry seal `85a132e8…`; line 2: the update line above, each line newline-terminated):** `66e4457bf46435289efdb16d921e3956f14167ab55406a867bd3a192c7d2a517`
