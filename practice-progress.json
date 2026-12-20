@@ -1,7 +1,7 @@
 {
   "cycle": 1,
-  "day_completed": 20,
-  "day_in_cycle": 20,
+  "day_completed": 21,
+  "day_in_cycle": 21,
   "days_total": 21,
   "milestones": [
     {
@@ -18,14 +18,14 @@
     }
   ],
   "next_milestone": {
-    "date": "2026-12-19",
-    "day": 21,
-    "kind": "Cycle Assessment"
+    "date": "2026-12-27",
+    "day": 28,
+    "kind": "Evolution Note"
   },
-  "practice": "The Legion \u2014 21-Day Practice",
+  "practice": "The Legion — 21-Day Practice",
   "repetitions_per_day": 1620,
-  "repetitions_recorded": 32400,
+  "repetitions_recorded": 34020,
   "repetitions_total": 34020,
   "state": "ACTIVE",
-  "updated": "2026-12-18"
+  "updated": "2026-12-20"
 }
