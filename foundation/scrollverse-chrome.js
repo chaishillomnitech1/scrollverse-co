@@ -9,8 +9,8 @@
 
   var CANON_NAV = [
     { id: 'inner-empire', label: 'The Inner Empire', href: '/inner-empire/', priority: true },
-    { id: 'portal',       label: 'Portal',           href: '/trinity-sovereign-portal.html' },
-    { id: 'music',        label: 'Music Hub',        href: '/smart-links.html' },
+    { id: 'portal',       label: 'Portal',           href: '/portal/' },
+    { id: 'music',        label: 'Music Hub',        href: '/music/' },
     { id: 'preservation', label: 'Preservation',     href: '/preservation/' },
     { id: 'laws',         label: 'Laws & Governance',href: '/laws-and-governance/' },
     { id: 'god-names',    label: 'God Names',        href: '/god-names/' },

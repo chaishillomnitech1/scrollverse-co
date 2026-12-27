@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en" data-sv-env="staging">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>XLVIIIblocks Full 240-Row Catalog &amp; Smart-Link Index &middot; ScrollVerse</title>
+  <meta name="description" content="Searchable 240-row XLVIIIblocks smart-link catalog built verbatim from catalog-export-working.csv: 79 verified vyd.co smart links (64 LIVE, 15 PRE-SAVE) and 161 honestly marked PENDING titles.">
+  <link rel="canonical" href="https://scrollverse.co/music/catalog/">
+  <meta property="og:site_name" content="ScrollVerse">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="XLVIIIblocks 240-Row Smart-Link Catalog · ScrollVerse">
+  <meta property="og:description" content="79 verified vyd.co smart links + 161 PENDING titles with individual release pages.">
+  <meta property="og:url" content="https://scrollverse.co/music/catalog/">
+  <meta name="theme-color" content="#0A0906">
+  <link rel="icon" type="image/png" href="/icons/icon-192x192.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/foundation/scrollverse-canon.css">
+  <style>
+    .sv-filter-bar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 18px; }
+    .sv-input, .sv-select {
+      background: var(--sv-obsidian);
+      color: var(--sv-ink);
+      border: 1px solid var(--sv-border);
+      border-radius: var(--sv-radius-sm);
+      padding: 10px 13px;
+      font-family: var(--sv-font-sans);
+      font-size: 0.9rem;
+    }
+    .sv-input { flex: 1; min-width: 220px; }
+    .sv-select { min-width: 220px; }
+    .sv-tab-btn {
+      font-family: var(--sv-font-mono);
+      font-size: 0.75rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 8px 13px;
+      border-radius: 999px;
+      border: 1px solid var(--sv-border);
+      background: var(--sv-surface-1);
+      color: var(--sv-ink-soft);
+      cursor: pointer;
+    }
+    .sv-tab-btn.is-active {
+      background: var(--sv-gold);
+      color: var(--sv-obsidian);
+      border-color: var(--sv-gold);
+      font-weight: 700;
+    }
+  </style>
+</head>
+<body>
+  <a class="sv-skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="sv-header" data-sv-chrome="header" data-active="music">
+    <div class="sv-wrap sv-header-inner">
+      <a class="sv-brand" href="/"><span class="sv-brand-seal" aria-hidden="true">SV</span><span class="sv-brand-text"><span class="sv-brand-title">ScrollVerse</span><span class="sv-brand-sub">SCROLL VERSE LLC &middot; Sovereign House</span></span></a>
+      <ul class="sv-nav"><li><a href="/inner-empire/" class="is-priority">The Inner Empire</a></li><li><a href="/music/" class="is-active" aria-current="page">Music Hub</a></li></ul>
+    </div>
+  </header>
+
+  <nav class="sv-subnav" aria-label="Music Hub Wings">
+    <div class="sv-wrap sv-subnav-inner">
+      <a href="/music/">Music Hub Door</a>
+      <a href="/music/catalog/" aria-current="page">Full 240-Row Catalog</a>
+      <a href="/music/archive-museum/">Digital Music Archive Museum</a>
+      <a href="/music/transmissions/">Transmissions &amp; Artist Services</a>
+      <a href="/smart-links.html">Legacy Smart Links (/smart-links.html)</a>
+    </div>
+  </nav>
+
+  <main id="main-content">
+    <section class="sv-hero">
+      <div class="sv-wrap">
+        <nav class="sv-breadcrumbs" aria-label="Breadcrumb">
+          <a href="/">ScrollVerse</a><span aria-hidden="true">/</span>
+          <a href="/music/">Music Hub</a><span aria-hidden="true">/</span>
+          <span>Full 240-Row Catalog</span>
+        </nav>
+
+        <p class="sv-kicker">MH-2 &middot; SOURCE OF TRUTH: CATALOG-EXPORT-WORKING.CSV</p>
+        <h1 class="sv-display">XLVIIIblocks Smart-Link Catalog</h1>
+        <p class="sv-lede">
+          All <strong>240 entries</strong> from the house's working catalog export: <strong>79 verified
+          <span class="sv-mono">vyd.co</span> smart links</strong> (64 LIVE + 15 PRE-SAVE) render active doors;
+          <strong>161 titles</strong> render their honest <span class="sv-mono">PENDING</span> state. Every row opens
+          its own dedicated release page.
+        </p>
+      </div>
+    </section>
+
+    <section class="sv-section sv-section--flush-top" style="padding-top:30px;">
+      <div class="sv-wrap">
+        <div class="sv-filter-bar" role="region" aria-label="Catalog filters">
+          <button class="sv-tab-btn is-active" data-status="ALL" type="button">All (240)</button>
+          <button class="sv-tab-btn" data-status="VERIFIED" type="button">Verified Smart Links (79)</button>
+          <button class="sv-tab-btn" data-status="LIVE" type="button">LIVE (64)</button>
+          <button class="sv-tab-btn" data-status="PRE-SAVE" type="button">PRE-SAVE (15)</button>
+          <button class="sv-tab-btn" data-status="PENDING" type="button">PENDING (161)</button>
+        </div>
+
+        <div class="sv-filter-bar">
+          <input class="sv-input" id="q" type="search" placeholder="Search title, artist, or shelf..." aria-label="Search catalog">
+          <select class="sv-select" id="groupSel" aria-label="Filter by catalog shelf">
+            <option value="">All 7 Catalog Shelves</option>
+          </select>
+          <span class="sv-mono sv-muted" id="matchCount" style="font-size:0.8rem;">Loading 240 catalog entries&hellip;</span>
+        </div>
+
+        <div class="sv-table-wrap">
+          <table class="sv-table">
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>Title &amp; Artist</th>
+                <th>Shelf / Group</th>
+                <th>Status</th>
+                <th>Smart Link</th>
+                <th>Release Page</th>
+              </tr>
+            </thead>
+            <tbody id="catalogBody">
+              <tr><td colspan="6" class="sv-mono sv-muted">Loading /music/data/catalog.json&hellip;</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+<section class="sv-everydoor" id="every-door">
+  <h2>Every Door &middot; Nothing Left Behind</h2>
+  <p class="sv-lede">Every house opens into every other house. Wherever you enter ScrollVerse, the whole empire stands one tap away &mdash; every door named, every room carried, nothing left behind.</p>
+  <nav class="sv-doorgrid">
+    <a href="https://scrollatlas.lol/">scrollatlas.lol &middot; The Living Archive</a>
+    <a href="https://chaishillomnitech1.github.io/sovereign-commerce/">Sovereign Commerce</a>
+    <a href="https://chaishillomnitech1.github.io/sovereign-commerce/visuals/">The Visuals Wing</a>
+    <a href="https://muse.ai/s/the-greats-rxa7hxv1r65nxt/lbz3vf2ZO7mzGffabHybHYapb_9yFaKsKaIF4hGxNEc">THE GREATS</a>
+    <a href="https://muse.ai/s/the-highways-hh7hxv2txcaxur/Gl8D6j2jXNVYOkahr4jnpm8k3_ovvcN29v9wR00xlJU">THE HIGHWAYS</a>
+    <a href="https://muse.ai/s/scrollverse-publishing-hy7hxv3xjdtgf/1DaSRXHdfVCryTWMc2zIinjECge4IVB49NocppGaTzw">ScrollVerse Publishing</a>
+    <a href="https://muse.ai/s/8-inf-8-the-trinity-fusion-zxa7hxg1xv7sxvxh/pidpFxSm51k6dUtmAy-pSkb4oBMk2pAH7l51V4LTvvo">8&#8734;8 Trinity Fusion Museum</a>
+    <a href="https://chaishillomnitech1.github.io/8inf8-trinity-fusion/">Trinity Fusion &middot; GitHub Mirror</a>
+    <a href="https://muse.ai/s/omni-gh6xurxyvlt3s/flisQcgoD1qYkEbbhgU_ddnpzRXdIFUbk88bBLFcvuE">Omni</a>
+    <a href="https://muse.ai/s/the-phoenix-nebula-the-exhibit-xao7clxqlxxkwxw/a42zyXz6_8EUChG_QTLT6acybJDEXmKdFEMTfd0QHo0">THE PHOENIX NEBULA &middot; The Exhibit</a>
+    <a href="https://github.com/chaishillomnitech1">GitHub &middot; chaishillomnitech1</a>
+  </nav>
+  <h3 class="sv-socialh">The Social Doors</h3>
+  <p class="sv-socialrow">Instagram &mdash; <a href="https://www.instagram.com/chaishill">@chaishill</a> &middot; TikTok &mdash; <a href="https://www.tiktok.com/@chaisthegreat1">@chaisthegreat1</a> &middot; YouTube &mdash; <a href="https://www.youtube.com/channel/UCckyB9uV_WNEsFKMdazXKsA">@ChaisHill-u1z</a> &middot; Pinterest &mdash; <a href="https://www.pinterest.com/hillchais/">@hillchais</a> &middot; Facebook &mdash; CEO Muse the Great Page &middot; Patreon &mdash; <a href="https://www.patreon.com/c/ChaistheGreat">ChaistheGreat</a> &middot; Reddit &mdash; Radiant_Sense_6521 &middot; Hugging Face &mdash; <a href="https://huggingface.co/Chaisthegreat1">Chaisthegreat1</a> &middot; X &mdash; <a href="https://x.com/Chaisthegreat">@Chaisthegreat</a></p>
+</section>
+
+  <footer class="sv-footer" data-sv-chrome="footer">
+    <div class="sv-wrap"><div class="sv-footer-base"><span>&copy; SCROLL VERSE LLC &middot; XLVIIIblocks 240-Row Working Catalog</span><span><a href="https://scrollatlas.lol" target="_blank" rel="noopener noreferrer">ScrollAtlas</a></span></div></div>
+  </footer>
+
+  <script src="/foundation/scrollverse-chrome.js" defer></script>
+  <script>
+  (function(){
+    var allRows = [];
+    var activeStatus = 'ALL';
+    var qEl = document.getElementById('q');
+    var groupSel = document.getElementById('groupSel');
+    var bodyEl = document.getElementById('catalogBody');
+    var countEl = document.getElementById('matchCount');
+
+    function esc(s){ return String(s||'').replace(/[&<>"]/g,function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+
+    function statusBadge(st){
+      if(st==='LIVE') return '<span class="sv-badge sv-badge--live">LIVE</span>';
+      if(st==='PRE-SAVE') return '<span class="sv-badge sv-badge--pending" style="color:var(--sv-cyan);border-color:rgba(55,200,212,0.5);">PRE-SAVE</span>';
+      return '<span class="sv-badge sv-badge--pending">PENDING</span>';
+    }
+
+    function render(){
+      var query = (qEl.value || '').trim().toLowerCase();
+      var grp = groupSel.value;
+      var filtered = allRows.filter(function(r){
+        if(activeStatus==='VERIFIED' && !r.smart_link_url) return false;
+        if(activeStatus!=='ALL' && activeStatus!=='VERIFIED' && r.status!==activeStatus) return false;
+        if(grp && r.group!==grp) return false;
+        if(query){
+          var hay = (r.title + ' ' + r.artist + ' ' + r.group).toLowerCase();
+          if(hay.indexOf(query)===-1) return false;
+        }
+        return true;
+      });
+
+      countEl.textContent = 'Showing ' + filtered.length + ' of ' + allRows.length + ' entries';
+
+      if(!filtered.length){
+        bodyEl.innerHTML = '<tr><td colspan="6" class="sv-mono sv-muted">No catalog rows match that filter.</td></tr>';
+        return;
+      }
+
+      bodyEl.innerHTML = filtered.map(function(r){
+        var smartCell = r.smart_link_url
+          ? '<a class="sv-btn ' + (r.status==='LIVE'?'sv-btn--gold':'sv-btn--cyan') + '" style="padding:6px 11px;font-size:0.74rem;" href="' + esc(r.smart_link_url) + '" target="_blank" rel="noopener noreferrer">' + (r.status==='LIVE'?'Smart Link ↗':'Pre-Save ↗') + '</a>'
+          : '<span class="sv-mono sv-muted" style="font-size:0.76rem;">PENDING</span>';
+        return '<tr>'
+          + '<td class="sv-mono sv-muted">' + String(r.index).padStart(3,'0') + '</td>'
+          + '<td><strong>' + esc(r.title) + '</strong>' + (r.artist ? '<br><span class="sv-muted" style="font-size:0.84rem;">' + esc(r.artist) + '</span>' : '') + '</td>'
+          + '<td style="font-size:0.84rem;color:var(--sv-ink-soft);">' + esc(r.group) + '</td>'
+          + '<td>' + statusBadge(r.status) + '</td>'
+          + '<td>' + smartCell + '</td>'
+          + '<td><a class="sv-mono" style="font-size:0.78rem;" href="' + esc(r.release_page) + '">Record &rarr;</a></td>'
+          + '</tr>';
+      }).join('');
+    }
+
+    Array.prototype.forEach.call(document.querySelectorAll('.sv-tab-btn'), function(btn){
+      btn.addEventListener('click', function(){
+        activeStatus = btn.getAttribute('data-status');
+        Array.prototype.forEach.call(document.querySelectorAll('.sv-tab-btn'), function(b){ b.classList.remove('is-active'); });
+        btn.classList.add('is-active');
+        render();
+      });
+    });
+
+    qEl.addEventListener('input', render);
+    groupSel.addEventListener('change', render);
+
+    fetch('/music/data/catalog.json', { cache: 'no-store' })
+      .then(function(r){ return r.json(); })
+      .then(function(data){
+        allRows = data.releases || [];
+        (data.summary && data.summary.groups || []).forEach(function(g){
+          var opt = document.createElement('option');
+          opt.value = g.name;
+          opt.textContent = g.name + ' (' + g.count + ')';
+          groupSel.appendChild(opt);
+        });
+        var params = new URLSearchParams(window.location.search);
+        if(params.get('group')) groupSel.value = params.get('group');
+        if(params.get('status')){
+          var st = params.get('status').toUpperCase();
+          var targetBtn = document.querySelector('.sv-tab-btn[data-status="' + st + '"]');
+          if(targetBtn) targetBtn.click(); else render();
+        } else {
+          render();
+        }
+      })
+      .catch(function(){
+        bodyEl.innerHTML = '<tr><td colspan="6" class="sv-mono sv-muted">Could not load /music/data/catalog.json.</td></tr>';
+      });
+  })();
+  </script>
+</body>
+</html>
