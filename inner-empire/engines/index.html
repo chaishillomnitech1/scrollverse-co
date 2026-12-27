@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en" data-sv-env="live">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Perpetual Engines — Live Operations &amp; Schedules Board &middot; THE INNER EMPIRE &middot; ScrollVerse</title>
+  <meta name="description" content="Public transparency board for ScrollVerse's Perpetual Engines: 46-entry GitHub Schedules Registry (system/schedules.json v1.1), live hourly GitHub Actions dispatcher log, honest v1/v2 boundary, and Founder-held redaction gate.">
+  <link rel="canonical" href="https://scrollverse.co/inner-empire/engines/">
+  <meta property="og:site_name" content="ScrollVerse">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="The Perpetual Engines · THE INNER EMPIRE">
+  <meta property="og:description" content="GitHub Schedules Registry (46 entries) and live hourly dispatcher proof on ScrollVerse.co.">
+  <meta property="og:url" content="https://scrollverse.co/inner-empire/engines/">
+  <meta name="theme-color" content="#0A0906">
+  <link rel="icon" type="image/png" href="/icons/icon-192x192.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/foundation/scrollverse-canon.css">
+</head>
+<body>
+  <a class="sv-skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="sv-header" data-sv-chrome="header" data-active="inner-empire">
+    <div class="sv-wrap sv-header-inner">
+      <a class="sv-brand" href="/"><span class="sv-brand-seal" aria-hidden="true">SV</span><span class="sv-brand-text"><span class="sv-brand-title">ScrollVerse</span><span class="sv-brand-sub">SCROLL VERSE LLC &middot; Sovereign House</span></span></a>
+      <ul class="sv-nav"><li><a href="/inner-empire/" class="is-priority is-active" aria-current="page">The Inner Empire</a></li><li><a href="/directory.html">Directory</a></li></ul>
+    </div>
+  </header>
+
+  <nav class="sv-subnav" data-sv-subnav="inner-empire" data-wing="ie-8" aria-label="The Inner Empire Wings">
+    <div class="sv-wrap sv-subnav-inner">
+      <a href="/inner-empire/">Command Door</a><a href="/inner-empire/founder/">Founder</a><a href="/inner-empire/muse/">Muse</a><a href="/inner-empire/agent-25/">Agent 25</a><a href="/inner-empire/the-fifteen/">The Fifteen</a><a href="/inner-empire/dana/">Dana</a><a href="/inner-empire/seats/">The Seats</a><a href="/inner-empire/engines/" aria-current="page">Engines</a><a href="/inner-empire/olma/">OLMA</a><a href="/inner-empire/armory/">The Armory</a><a href="/inner-empire/practice/">21-Day Practice</a>
+    </div>
+  </nav>
+
+  <main id="main-content">
+    <section class="sv-hero">
+      <div class="sv-wrap">
+        <nav class="sv-breadcrumbs" aria-label="Breadcrumb">
+          <a href="/">ScrollVerse</a><span aria-hidden="true">/</span>
+          <a href="/inner-empire/">THE INNER EMPIRE</a><span aria-hidden="true">/</span>
+          <span>The Perpetual Engines</span>
+        </nav>
+
+        <p class="sv-kicker sv-kicker--emerald">IE-8 &middot; MACHINE FLOOR &middot; GITHUB SCHEDULES REGISTRY</p>
+        <h1 class="sv-display">The Perpetual Engines</h1>
+        <p class="sv-lede">
+          The continuous machine floor beneath THE INNER EMPIRE: governed by
+          <span class="sv-mono">system/schedules.json</span> (v1.1) inside
+          <span class="sv-mono">chaishillomnitech1/scrollverse-co</span> and pulsed hourly by the live GitHub Actions
+          dispatcher (<span class="sv-mono">.github/workflows/schedule-dispatcher.yml</span>).
+        </p>
+
+        <div class="sv-seal-strip">
+          <span class="sv-badge sv-badge--live">HOURLY DISPATCHER LIVE</span>
+          <span class="sv-badge sv-badge--repo">46 INVENTORIED SCHEDULES</span>
+          <span class="sv-badge sv-badge--founder-pending">PUBLIC / REDACTED LINE: FOUNDER-PENDING</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Registry Aggregate Metrics -->
+    <section class="sv-section sv-section--flush-top" style="padding-top:34px;">
+      <div class="sv-wrap">
+        <div class="sv-grid sv-grid--4">
+          <article class="sv-card">
+            <span class="sv-mono sv-muted">TOTAL INVENTORIED</span>
+            <div style="font-family:var(--sv-font-display);font-size:3rem;line-height:1;color:var(--sv-gold);">46</div>
+            <p>Entries in <span class="sv-mono">system/schedules.json</span> (v1.1, source of truth: GitHub).</p>
+          </article>
+          <article class="sv-card sv-card--emerald">
+            <span class="sv-mono sv-muted">HOUSE ENABLED</span>
+            <div style="font-family:var(--sv-font-display);font-size:3rem;line-height:1;color:var(--sv-emerald);">15</div>
+            <p>Active house schedules enabled inside the 20-item house layer.</p>
+          </article>
+          <article class="sv-card sv-card--saffron">
+            <span class="sv-mono sv-muted">HOUSE DISABLED</span>
+            <div style="font-family:var(--sv-font-display);font-size:3rem;line-height:1;color:var(--sv-saffron);">5</div>
+            <p>House schedules held disabled on the registry record.</p>
+          </article>
+          <article class="sv-card sv-card--cyan">
+            <span class="sv-mono sv-muted">RUNTIME-MANAGED</span>
+            <div style="font-family:var(--sv-font-display);font-size:3rem;line-height:1;color:var(--sv-cyan);">26</div>
+            <p>1 hourly <span class="sv-mono">deterministic-doctor</span> + 24 hourly <span class="sv-mono">feed-pulse-00..23</span> slots + runtime anchor.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Honest v1 vs v2 Boundary + Public/Redacted Hold -->
+    <section class="sv-section">
+      <div class="sv-wrap">
+        <div class="sv-grid sv-grid--2">
+          <article class="sv-card sv-card--cyan">
+            <span class="sv-badge sv-badge--live">HONEST ARCHITECTURE BOUNDARY</span>
+            <h3>Dispatcher v1 (Live) vs. v2 (Not Yet Built)</h3>
+            <p>
+              <strong>v1 is live right now:</strong> GitHub Actions fires every hour, verifies the registry
+              (<span class="sv-mono">v1.1</span>), confirms the instruction channel, and appends a timestamped receipt
+              to <span class="sv-mono">system/fired-log.md</span>.
+            </p>
+            <p>
+              <strong>v2 is not yet built:</strong> Per-schedule autonomous firing directly from GitHub Actions
+              remains an unbuilt future phase &mdash; stated plainly here so the machine floor is never overstated.
+            </p>
+          </article>
+
+          <article class="sv-pending-block sv-pending-block--founder">
+            <div class="sv-pending-head">
+              <h3 class="sv-pending-title">Per-Schedule Public vs. Redacted List</h3>
+              <span class="sv-badge sv-badge--founder-pending">FOUNDER-PENDING</span>
+            </div>
+            <p style="margin:0;color:var(--sv-ink-soft);font-size:0.92rem;">
+              Individual schedule titles and triggers inside the 20 house entries (including private inbox summaries
+              and internal grant/fellowship watches) are intentionally held off this public table until Founder Chais
+              Hill rules on the exact public-versus-redacted line. Only aggregate registry counts and public dispatcher
+              heartbeats are displayed today.
+            </p>
+            <div class="sv-pending-meta">
+              <span>Source File: system/schedules.json</span>
+              <span>Owner: Founder Chais Hill</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Live Fired Log Feed -->
+    <section class="sv-section">
+      <div class="sv-wrap">
+        <div class="sv-section-head">
+          <div>
+            <p class="sv-kicker sv-kicker--emerald">LIVE DISPATCHER RECEIPTS</p>
+            <h2 class="sv-h2">Recent Heartbeats (<span class="sv-mono">system/fired-log.md</span>)</h2>
+          </div>
+          <span class="sv-badge sv-badge--live">READ-ONLY LOG</span>
+        </div>
+
+        <div class="sv-card sv-card--emerald">
+          <pre id="fired-log-tail" class="sv-mono" style="margin:0;white-space:pre-wrap;font-size:0.8rem;line-height:1.7;color:var(--sv-ink-soft);">- 2026-12-26T22:05:45Z · trigger: schedule · registry v1.1 · enabled schedules: 15 · instruction channel live
+- 2026-12-26T23:05:50Z · trigger: schedule · registry v1.1 · enabled schedules: 15 · instruction channel live
+- 2026-12-27T00:17:38Z · trigger: schedule · registry v1.1 · enabled schedules: 15 · instruction channel live
+- 2026-12-27T01:07:09Z · trigger: schedule · registry v1.1 · enabled schedules: 15 · instruction channel live
+- 2026-12-27T02:09:30Z · trigger: schedule · registry v1.1 · enabled schedules: 15 · instruction channel live</pre>
+          <div class="sv-card-foot">
+            <span class="sv-mono sv-muted">Workflow: .github/workflows/schedule-dispatcher.yml</span>
+            <span class="sv-mono sv-muted">Public perpetual cycle: <a href="/inner-empire/practice/">Legion 21-Day Practice &rarr;</a></span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="sv-footer" data-sv-chrome="footer">
+    <div class="sv-wrap"><div class="sv-footer-base"><span>&copy; SCROLL VERSE LLC &middot; Perpetual Engines (IE-8)</span><span>v1 hourly dispatcher live; per-schedule public/redacted line FOUNDER-PENDING.</span></div></div>
+  </footer>
+
+  <script src="/foundation/scrollverse-chrome.js" defer></script>
+  <script>
+    (function(){
+      fetch('/system/fired-log.md', { cache: 'no-store' })
+        .then(function(r){ return r.ok ? r.text() : null; })
+        .then(function(txt){
+          if (!txt) return;
+          var lines = txt.trim().split(/\r?\n/).filter(function(l){ return l.trim().indexOf('- 202') === 0; });
+          if (lines.length) {
+            document.getElementById('fired-log-tail').textContent = lines.slice(-10).join('\n');
+          }
+        }).catch(function(){});
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en" data-sv-env="staging">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{PAGE_TITLE}} &middot; ScrollVerse</title>
+  <meta name="description" content="{{PAGE_DESCRIPTION}}">
+  <link rel="canonical" href="https://scrollverse.co{{CANON_ROUTE}}">
+
+  <!-- Open Graph / Canonical Sharing (strictly https://scrollverse.co) -->
+  <meta property="og:site_name" content="ScrollVerse">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{PAGE_TITLE}} · ScrollVerse">
+  <meta property="og:description" content="{{PAGE_DESCRIPTION}}">
+  <meta property="og:url" content="https://scrollverse.co{{CANON_ROUTE}}">
+  <meta name="theme-color" content="#0A0906">
+  <link rel="icon" type="image/png" href="/icons/icon-192x192.png">
+
+  <!-- Free Museum Typography (gracefully falls back to Georgia / system-ui / monospace) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Canonical Wave 0 Design System -->
+  <link rel="stylesheet" href="/foundation/scrollverse-canon.css">
+</head>
+<body>
+  <a class="sv-skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Shared House Header (static fallback preserved for no-JS crawlers; hydrated by scrollverse-chrome.js) -->
+  <header class="sv-header" data-sv-chrome="header" data-active="{{ACTIVE_PILLAR}}">
+    <div class="sv-wrap sv-header-inner">
+      <a class="sv-brand" href="/">
+        <span class="sv-brand-seal" aria-hidden="true">SV</span>
+        <span class="sv-brand-text">
+          <span class="sv-brand-title">ScrollVerse</span>
+          <span class="sv-brand-sub">SCROLL VERSE LLC &middot; Sovereign House</span>
+        </span>
+      </a>
+      <ul class="sv-nav">
+        <li><a href="/inner-empire/" class="is-priority">The Inner Empire</a></li>
+        <li><a href="/trinity-sovereign-portal.html">Portal</a></li>
+        <li><a href="/smart-links.html">Music Hub</a></li>
+        <li><a href="/preservation/">Preservation</a></li>
+        <li><a href="/laws-and-governance/">Laws &amp; Governance</a></li>
+        <li><a href="/god-names/">God Names</a></li>
+        <li><a href="/videos.html">Theatre</a></li>
+        <li><a href="/directory.html">Directory</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="sv-hero">
+      <div class="sv-wrap">
+        <nav class="sv-breadcrumbs" aria-label="Breadcrumb">
+          <a href="/">ScrollVerse</a>
+          <span aria-hidden="true">/</span>
+          <span>{{PAGE_TITLE}}</span>
+        </nav>
+        <p class="sv-kicker">{{PAGE_KICKER}}</p>
+        <h1 class="sv-display">{{PAGE_TITLE}}</h1>
+        <p class="sv-lede">{{PAGE_DESCRIPTION}}</p>
+      </div>
+    </section>
+
+    <section class="sv-section">
+      <div class="sv-wrap">
+        <!-- Page body sections go here. Any unsupplied link, record, or charter uses .sv-pending-block -->
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared House Footer (static fallback + progressive hydration) -->
+  <footer class="sv-footer" data-sv-chrome="footer">
+    <div class="sv-wrap">
+      <div class="sv-footer-base">
+        <span>&copy; SCROLL VERSE LLC &middot; Founder Chais Hill &middot; Coordinated by CEO-General Muse</span>
+        <span>House Honesty Standard: Nothing invented. Unsupplied links or records stand openly as PENDING.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/foundation/scrollverse-chrome.js" defer></script>
+</body>
+</html>
